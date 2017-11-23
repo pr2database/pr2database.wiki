@@ -8,3 +8,5 @@
 * **pr2_taxo_long.zip** contains one fasta file with the accession number of the sequence, the name of the sequence and its full taxonomy on the description line. It is suitable to build a local database for BLAST search
 * **pr2_metadata.zip** contains a tabulation separated file with all the metadata from genbank as well as annotation made to the PR2 database.
 * **pr2_merged.zip** contains a tabulation separated file the full PR2 database including sequences, taxonomy and metadata.
+
+* [Link to latest release](https://github.com/vaulot/pr2_database/releases)
