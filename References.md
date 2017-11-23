@@ -4,6 +4,9 @@
 
 * Tragin, M., Lopes dos Santos, A., Christen, R., and Vaulot, D. (2016). Diversity and ecology of green microalgae in marine systems: an overview based on 18S rRNA gene sequences. Perspect. Phycol. 3, 141–154. doi:10.1127/pip/2016/0059.
 
+### Ochrophyta
+* Ichinomiya, M., dos Santos, A. L., Gourvil, P., Yoshikawa, S., Kamiya, M., Ohki, K., et al. (2016). Diversity and oceanic distribution of the Parmales (Bolidophyceae), a picoplanktonic group closely related to diatoms. ISME J. 10, 2419–2434. doi:10.1038/ismej.2016.38.
+
 ### Haptophyta
 * Edvardsen, B., Egge, E. S., and Vaulot, D. (2016). Diversity and distribution of haptophytes revealed by environmental sequencing and metabarcoding – a review. Perspect. Phycol. 3, 77–91. doi:10.1127/pip/2016/0052.
 
