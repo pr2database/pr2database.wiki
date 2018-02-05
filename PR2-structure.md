@@ -12,6 +12,7 @@
 
 ## Rules for PR2 ID
 Accession.Start.End_X
+
 For example AF530536.1.1695_U
 * AF530536 : GenBank accession number
 * 1 : Start of the 18S rRNA in the GenBank sequence
