@@ -10,3 +10,14 @@
      * if level _i-1_ is known, use level _i-1_ followed by "_X" , e.g. "Stramenopiles_X" at Division level
      * if level _i-1_ is unknown, use level _i-1_ followed by "X" , e.g. "Stramenopiles_XX" at Class level
 
+## Rules for PR2 ID
+Accession.Start.End_X
+For example AF530536.1.1695_U
+* AF530536 : GenBank accession number
+* 1 : Start of the 18S rRNA in the GenBank sequence
+* 1695 : Start of the 18S rRNA in the GenBank sequence
+* X can take any of the following values
+       * G: genomic sequence containing a described intron (rDNA)
+       * R: the previous genomic rRNA sequence, without the intron(s)
+       * U: no intron described, but intron(s) may be present
+       * UC: introns were detected in silico and removed from the sequence (putative rRNA)]
