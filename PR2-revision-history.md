@@ -1,7 +1,8 @@
 ## Condensed list of changes  
 
 PR2 version | Date | Who | Major group updated  
---- | --- | --- | ---   
+--- | --- | --- | ---  
+4.8 | 06/02/2018 | Martina Strittmatter | Cercozoa, Perkinsea  
 4.7 | 27/09/2017 | C. Bachy, Wei-Ting Chen | Cilates (Sprirotrichea)
 4.6 | 23/08/2017 | D. Vaulot | Bolidophyceae corrected according to Kuwata et al. 2017 (3 env clades)  
 |   |   |   | Pelagophyceae
@@ -20,6 +21,18 @@ PR2 version | Date | Who | Major group updated
 3.0 | 31/8/2015 | M. Tragin | Chlorophyta  
 2.0 | 07/02/2015 | T. Biard | Rhizaria  
 1.1 | 04/01/2015 | D. Vaulot | Transfer from previous PR2 database 
+
+## Version 4.8.0
+**Annotators** : "Martina Strittmatter" <mstrittmatter@sb-roscoff.fr>
+**Date** : 06-02-2018
+
+#### Cercozoa
+* Taxonomy updated : 12 sequences
+* Added : 16 sequences
+
+#### Perkinsea
+* Taxonomy updated : 2 sequences
+
 
 ## Version 4.7.2
 **Annotators** : Wei-Ting Chen  
