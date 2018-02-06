@@ -2,7 +2,7 @@
 
 PR2 version | Date | Who | Major group updated  
 --- | --- | --- | ---  
-4.8 | 06/02/2018 | Martina Strittmatter | Cercozoa, Perkinsea  
+4.8 | 06/02/2018 | Martina Strittmatter | Cercozoa, Perkinsea (30 sequences)
 4.7 | 27/09/2017 | C. Bachy, Wei-Ting Chen | Cilates (Sprirotrichea)
 4.6 | 23/08/2017 | D. Vaulot | Bolidophyceae corrected according to Kuwata et al. 2017 (3 env clades)  
 |   |   |   | Pelagophyceae
