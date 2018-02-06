@@ -22,8 +22,8 @@ PR2 version | Date | Who | Major group updated
 2.0 | 07/02/2015 | T. Biard | Rhizaria  
 1.1 | 04/01/2015 | D. Vaulot | Transfer from previous PR2 database 
 
-## Version 4.8.0
-**Annotators** : "Martina Strittmatter" <mstrittmatter@sb-roscoff.fr>
+## Version 4.8.0  
+**Annotators** : "Martina Strittmatter" <mstrittmatter@sb-roscoff.fr>  
 **Date** : 06-02-2018
 
 #### Cercozoa
