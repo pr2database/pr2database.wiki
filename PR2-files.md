@@ -1,8 +1,8 @@
 ## The following flat files are provided for each release
 
-* **pr2_mothur** contains two files for use with Qiime or Mothur.
-  + pr2_mothur.fasta.gz contains all sequences in fasta format with the accession in the description line
-  + pr2_mothur.tax.gz contains the taxonomy of each sequence separated from the accession number by a tabulation
+* two files for use with Qiime or Mothur.
+  + **pr2_mothur.fasta.gz** contains all sequences in fasta format with the accession in the description line
+  + **pr2_mothur.tax.gz** contains the taxonomy of each sequence separated from the accession number by a tabulation
       + Note :Qiime only use 7 taxonomical levels by default.
 * **pr2_UTAX.fasta.gz** contains one fasta file with the accession number of the sequence and its full taxonomy on the description line in the UTAX format. It is suitable to use with USEARCH and VSEARCH.
 * **pr2_dada2.fasta.gz** contains a [dada2](https://benjjneb.github.io/dada2/index.html) format compatible training file 
