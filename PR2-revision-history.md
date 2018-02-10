@@ -1,4 +1,4 @@
-## Condensed list of changes  
+## Condensed list of changes for taxonomy 
 
 PR2 version | Date | Who | Major group updated  
 --- | --- | --- | ---  
