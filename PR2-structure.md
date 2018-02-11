@@ -3,7 +3,7 @@
 * All taxonomy paths are unique. For example for a given Class, all higher levels are similar (Division -> Supergroup -> Kingdom)
 * No taxon can appear at different levels. For example "Stramenopiles" cannot appear at both the Supergroup and Division levels. 
 
-## Rules for naming taxonomic levels
+#### Rules for naming taxonomic levels
 * No space (use underscore).  For example Home_sapiens
 * If species is not known use "Genus_sp." (note the . after sp).  The Genus level can be a level with Xs (see next rule): e.g. "Stramenopiles_XXXX_sp.",
 * If level _i_ is unknown
@@ -14,7 +14,7 @@
 * Minimum length = 500 bp
 * Maximum number of ambuiguities (N) = 20
 
-## Construction of PR2 id
+## Construction of PR2 id (pr2_accession)
 Accession.Start.End_X  
 For example AF530536.1.1695_U
 * AF530536 : GenBank accession number
@@ -27,12 +27,14 @@ For example AF530536.1.1695_U
        * UC: introns were detected in silico and removed from the sequence (putative rRNA)]  
 
 ## Database structure (tables and fields)
-Table | Field | Comment  
+Table | Fields | Comment  
 --- | ---  | ---
-pr2_main |  |  
-pr2_sequence |  |  
-pr2_metadata |  |  
-taxo |  |  
+pr2_main | pr2_accession, genbank_accession, species, editing hitory |  
+pr2_sequence | genbank_accession, sequence | linked to pr2_main by genbank_accession  
+pr2_metadata | metadata from GenBank and from published references |  linked to pr2_main by genbank_accession
+taxo | kingdom -> species, editing history |  linked to pr2_main by species
+
+#### History of database structure changes
 
 PR2 version | Table | Field | Action | Comment  
 --- | --- | --- | ---  | ---
