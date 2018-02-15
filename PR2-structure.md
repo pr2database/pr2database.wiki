@@ -34,6 +34,8 @@ pr2_sequence | genbank_accession, sequence | linked to pr2_main by genbank_acces
 pr2_metadata | metadata from GenBank and from published references |  linked to pr2_main by genbank_accession
 taxo | kingdom -> species, editing history |  linked to pr2_main by species
 
+![pr2 database structure](https://github.com/vaulot/pr2_database/blob/master/pr2_database_structure_4.9.0.png)
+
 #### History of database structure changes
 
 PR2 version | Table | Field | Action | Comment  
