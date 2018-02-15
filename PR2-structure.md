@@ -38,6 +38,7 @@ taxo | kingdom -> species, editing history |  linked to pr2_main by species
 
 PR2 version | Table | Field | Action | Comment  
 --- | --- | --- | ---  | ---
+4.9 | pr2_metadata | eukref_xxx | M | renamed to pr2_xxx to reflect the fact that these fields will also be updated independantly of EukRef
 4.9 | pr2_main | reference_sequence | A | designate sequences that can be used as reference e.g. for alignment  
 4.8 | pr2_main, taxo | xx_date (e.g. edited_date) | R | redundant with xx_version (e.g. edited_version) fields  
 4.8 | pr2_sequence | sequence_length | M | Minimum length is now 500 bp.  
