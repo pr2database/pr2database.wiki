@@ -2,6 +2,7 @@
 
 PR2 version | Date | Who | Major group updated  
 --- | --- | --- | ---  
+4.9 | 20/02/2018 | Solenn Mordret | Dinophyceae - Incorporation of the DinoRef database (1564 sequences verified and updated, 213 added)
 4.8 | 06/02/2018 | Martina Strittmatter | Cercozoa, Perkinsea (30 sequences)
 4.7 | 27/09/2017 | C. Bachy, Wei-Ting Chen | Cilates (Sprirotrichea)
 4.6 | 23/08/2017 | D. Vaulot | Bolidophyceae corrected according to Kuwata et al. 2017 (3 env clades)  
@@ -21,6 +22,23 @@ PR2 version | Date | Who | Major group updated
 3.0 | 31/8/2015 | M. Tragin | Chlorophyta  
 2.0 | 07/02/2015 | T. Biard | Rhizaria  
 1.1 | 04/01/2015 | D. Vaulot | Transfer from previous PR2 database 
+
+## Release 4.9.0
+**Annotators** : Solenn Mordret, SZN, Naples
+**Date** : 20-02-2018
+
+#### Dinoflagellata
+* Division : "Dinophyta" changed to "Dinoflagellata"  
+* Number of taxa edited : 557
+* Sequences with taxonomy verified and/or updated : 1564
+* Sequences added : 213
+* Sequences with metadata complemented (life_style, host, env_biome, references) :  1658
+
+A set of 1657 sequences have been labelled as **references** for dinoflagellates.
+
+This upgrade is described in the following paper which has been accepted for publication :
+
+> Mordret, S., Piredda, R., Vaulot, D., Montresor, M., Kooistra, W.H.C.F., and Sarno, D. (2018) DinoREF: a curated dinoflagellate (Dinophyceae) reference database for the 18S rRNA gene. Mol. Ecol. Resour. in press:
 
 ## Version 4.8.0  
 **Annotators** : "Martina Strittmatter" <mstrittmatter@sb-roscoff.fr>  
