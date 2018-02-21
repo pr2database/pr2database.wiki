@@ -1,5 +1,6 @@
 Welcome to the pr2_database wiki!
 
+* [Latest PR2 release](https://github.com/vaulot/pr2_database/releases)
 * [PR2 database structure](https://github.com/vaulot/pr2_database/wiki/PR2-structure)
 * [PR2 files provided](https://github.com/vaulot/pr2_database/wiki/PR2-files)
 * [PR2 revision history](https://github.com/vaulot/pr2_database/wiki/PR2-revision-history)
