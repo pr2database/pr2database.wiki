@@ -2,7 +2,7 @@
 
 PR2 version | Date | Who | Major group updated  
 --- | --- | --- | ---  
-4.9 | 20/02/2018 | Solenn Mordret | Dinophyceae - Incorporation of the DinoRef database (1564 sequences verified and updated, 213 added)
+4.9 | 20/02/2018 | Solenn Mordret, Roberta Piredda, Diana Sarno | Dinophyceae - Incorporation of the DinoRef database (1564 sequences verified and updated, 213 added)
 4.8 | 06/02/2018 | Martina Strittmatter | Cercozoa, Perkinsea (30 sequences)
 4.7 | 27/09/2017 | C. Bachy, Wei-Ting Chen | Cilates (Sprirotrichea)
 4.6 | 23/08/2017 | D. Vaulot | Bolidophyceae corrected according to Kuwata et al. 2017 (3 env clades)  
@@ -24,7 +24,7 @@ PR2 version | Date | Who | Major group updated
 1.1 | 04/01/2015 | D. Vaulot | Transfer from previous PR2 database 
 
 ## Release 4.9.0
-**Annotators** : Solenn Mordret, SZN, Naples
+**Annotators** : Solenn Mordret, Roberta Piredda, Diana Sarno, SZN, Naples
 **Date** : 20-02-2018
 
 #### Dinoflagellata
