@@ -1,8 +1,8 @@
-## The following flat files are provided for each release
+## List of files are provided for each release
 
 **Important note** : All files are in UNIX format (end of lines are indicated Line Feed-LF only).  Please see at the bottom of the file how to converts the files to Windows format (end of lines are CR+LF). See at the bottom of this page how to convert.
 
-* two files for use with Qiime or Mothur.
+* Two files for use with Qiime or Mothur.
   + **pr2_mothur.fasta.gz** contains all sequences in fasta format with the accession in the description line
   + **pr2_mothur.tax.gz** contains the taxonomy of each sequence separated from the accession number by a tabulation
       + Note :Qiime only use 7 taxonomical levels by default.
