@@ -23,7 +23,19 @@ PR2 version | Date | Who | Major group updated
 2.0 | 07/02/2015 | T. Biard | Rhizaria  
 1.1 | 04/01/2015 | D. Vaulot | Transfer from previous PR2 database 
 
-## Release 4.9.0
+## Version 4.9.1
+
+This is a minor update.  
+
+The taxonomy of the following three sequences has been fixed.
+
+* FJ402948.1.1186_U
+* FJ402949.1.1210_U
+* LC054937.1.1751_U
+
+The [wiki](https://github.com/vaulot/pr2_database/wiki/PR2-files) has also been updated to explain how to convert files from UNIX to DOS.
+
+## Version 4.9.0
 **Annotators** : Solenn Mordret, Roberta Piredda, Diana Sarno, SZN, Naples
 **Date** : 20-02-2018
 
