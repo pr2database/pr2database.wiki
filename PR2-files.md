@@ -82,6 +82,8 @@ All files are in UNIX format (end of lines are indicated Line Feed-LF only).  Pl
 
 ![](https://github.com/vaulot/pr2_database/blob/master/img/notepad_convert_lines.png)  
 
-4. Save the files  
+4. Now the file should like the image below (red arrow)
+5. Save the file under the same name by clicking on the disk icon (blue arrow)
 
-![](https://github.com/vaulot/pr2_database/blob/master/img/notepad_windows_line.png)  
+![](https://github.com/vaulot/pr2_database/blob/master/img/notepad_windows_line.png) 
+
