@@ -23,6 +23,14 @@ PR2 version | Date | Who | Major group updated
 2.0 | 07/02/2015 | T. Biard | Rhizaria  
 1.1 | 04/01/2015 | D. Vaulot | Transfer from previous PR2 database 
 
+## Version 4.9.2
+
+Minor changes. Two entries have been fixed:  
+
+* LC054938.1.1770_U - Taxonomy had a hard return in one the field
+* KJ995958.1.1684_U - Had a space before the PR2 accession id
+
+
 ## Version 4.9.1
 
 This is a minor update.  
