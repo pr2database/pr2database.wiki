@@ -2,6 +2,7 @@
 
 PR2 version | Date | Who | Major group updated  
 --- | --- | --- | ---  
+4.10 | 07/03/2018 | D. Vaulot | Fixing artefactual sequences, removing chimeras and labelling reference sequences
 4.9 | 20/02/2018 | Solenn Mordret, Roberta Piredda, Diana Sarno | Dinophyceae - Incorporation of the DinoRef database (1564 sequences verified and updated, 213 added)
 4.8 | 06/02/2018 | Martina Strittmatter | Cercozoa, Perkinsea (30 sequences)
 4.7 | 27/09/2017 | C. Bachy, Wei-Ting Chen | Cilates (Sprirotrichea)
@@ -22,6 +23,11 @@ PR2 version | Date | Who | Major group updated
 3.0 | 31/8/2015 | M. Tragin | Chlorophyta  
 2.0 | 07/02/2015 | T. Biard | Rhizaria  
 1.1 | 04/01/2015 | D. Vaulot | Transfer from previous PR2 database 
+
+## Version 4.10.0
+* 1102 PR2 sequences were longer than the corresponding GenBank sequences (see [Issue #6](https://github.com/vaulot/pr2_database/issues/6)).  Some of these sequences were recovered from the original PR2 database (from 2012) while some other were reextracted from the GenBank record.
+* 7 PR2 sequences that were identified as chimeras in the original PR2 database have been removed
+* 21537 PR2 sequences have been labelled as reference sequences from the original PR2 database.
 
 ## Version 4.9.2
 
