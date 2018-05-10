@@ -11,5 +11,6 @@ Welcome to the PR2 database wiki!
 * [List of taxonomic groups updated](https://github.com/vaulot/pr2_database/wiki/Taxonomic-groups-updated)
 * [References used to annotate PR2 database](https://github.com/vaulot/pr2_database/wiki/References)
 
+# Issues
 Please deposit any Issue on GitHub [here](https://github.com/vaulot/pr2_database/issues)
 
