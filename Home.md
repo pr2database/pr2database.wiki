@@ -7,7 +7,7 @@ Welcome to the PR2 database wiki!
 
 # Releases
 * [Latest PR2 release](https://github.com/vaulot/pr2_database/releases)
-* [PR2 revision history](https://github.com/vaulot/pr2_database/wiki/PR2-revision-history)
+* [PR2 revision history](https://github.com/vaulot/pr2_database/wiki/PR2-revision-history---condensed)
 * [List of taxonomic groups updated](https://github.com/vaulot/pr2_database/wiki/Taxonomic-groups-updated)
 * [References used to annotate PR2 database](https://github.com/vaulot/pr2_database/wiki/References)
 
