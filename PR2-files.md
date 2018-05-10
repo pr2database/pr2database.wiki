@@ -11,6 +11,8 @@
 * **pr2_taxo_long.fasta.gz** contains one fasta file with the accession number of the sequence, the name of the sequence and its full taxonomy on the description line. It is suitable to build a local database for BLAST search
 * **pr2_metadata.csv.gz** contains a tabulation separated file with all the metadata from genbank as well as annotation made to the PR2 database.
 * **pr2_merged.csv.gz** contains a tabulation separated file the full PR2 database including sequences, taxonomy and metadata.
+* **pr2.rds**. This file can be read with the R software using `readRDS("pr2.rds")`
+* **pr2.sqlite**. The PR2 database under the [SQLite](https://www.sqlite.org/index.html) format 
 
 * [Link to latest release](https://github.com/vaulot/pr2_database/releases)
 
