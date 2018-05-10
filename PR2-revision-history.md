@@ -51,8 +51,8 @@ The taxonomy of the following three sequences has been fixed.
 The [wiki](https://github.com/vaulot/pr2_database/wiki/PR2-files) has also been updated to explain how to convert files from UNIX to DOS.
 
 ## Version 4.9.0
-**Annotators** : Solenn Mordret, Roberta Piredda, Diana Sarno, SZN, Naples
-**Date** : 20-02-2018
+**Annotators** : Solenn Mordret, Roberta Piredda, Diana Sarno, SZN, Naples    
+**Date** : 20-02-2018   
 [R Processing steps](https://vaulot.github.io/pr2/PR2_update_4.9.0_DinoRef.html)
 #### Dinoflagellata
 * Division : "Dinophyta" changed to "Dinoflagellata"  
