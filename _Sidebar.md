@@ -1,10 +1,11 @@
-##  PR2 information
+[Home](https://github.com/vaulot/pr2_database/wiki/Home)
+###  PR2 information
 * [Database structure](https://github.com/vaulot/pr2_database/wiki/PR2-structure)
 * [Statistics](https://vaulot.github.io/pr2/PR2_analysis.html)
 * [Files provided](https://github.com/vaulot/pr2_database/wiki/PR2-files)
-* [Papers citing PR2]()
+* [Papers citing PR2](https://github.com/vaulot/pr2_database/wiki/Papers-citing-PR2)
 
-## PR2 releases
+### PR2 releases
 * [Latest release](https://github.com/vaulot/pr2_database/releases)
 * Revision history
      * [condensed](https://github.com/vaulot/pr2_database/wiki/PR2-revision-history---condensed)
@@ -12,5 +13,5 @@
 * [Taxonomic groups updated](https://github.com/vaulot/pr2_database/wiki/Taxonomic-groups-updated)
 * [References used](https://github.com/vaulot/pr2_database/wiki/References)
 
-## Issues
-* [Issues](https://github.com/vaulot/pr2_database/issues)
+### Issues
+* [Report here](https://github.com/vaulot/pr2_database/issues)
