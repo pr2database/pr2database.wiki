@@ -13,4 +13,4 @@
 * [References used](https://github.com/vaulot/pr2_database/wiki/References)
 
 ## Issues
-[Issues](https://github.com/vaulot/pr2_database/issues)
+* [Issues](https://github.com/vaulot/pr2_database/issues)
