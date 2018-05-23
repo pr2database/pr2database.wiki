@@ -1,6 +1,7 @@
 Welcome to the PR2 database wiki!
 
 # Basic information about PR2
+* [PR2 slide presentation](https://speakerdeck.com/vaulot/pr2-18s-rrna-sequence-database)
 * [PR2 database structure](https://github.com/vaulot/pr2_database/wiki/PR2-structure)
 * [PR2 statistics](https://vaulot.github.io/pr2/PR2_analysis.html)
 * [PR2 files provided](https://github.com/vaulot/pr2_database/wiki/PR2-files)
