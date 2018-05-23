@@ -1,5 +1,6 @@
 [Home](https://github.com/vaulot/pr2_database/wiki/Home)
 ###  PR2 information
+* [Slide presentation](https://speakerdeck.com/vaulot/pr2-18s-rrna-sequence-database)
 * [Database structure](https://github.com/vaulot/pr2_database/wiki/PR2-structure)
 * [Statistics](https://vaulot.github.io/pr2/PR2_analysis.html)
 * [Files provided](https://github.com/vaulot/pr2_database/wiki/PR2-files)
