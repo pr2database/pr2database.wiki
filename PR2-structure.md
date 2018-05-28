@@ -40,6 +40,7 @@ taxo | kingdom -> species, editing history |  linked to pr2_main by species
 
 PR2 version | Table | Field | Action | Comment  
 --- | --- | --- | ---  | ---
+4.11 | pr2_metadata | eukref_publication eukref_authors eukref_journal eukref_notes | A | Added
 4.11 | pr2_metadata | eukref_xxx | M | renamed back to eukref_xxx
 4.11  | pr2_main | taxo_id | R | not used anymore since linked is done by species (this will be probably reinstated later on a different form using a different format for the taxonomy table).
 4.9 | pr2_metadata | eukref_xxx | M | renamed to pr2_xxx to reflect the fact that these fields will also be updated independantly of EukRef
