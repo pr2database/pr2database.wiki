@@ -17,6 +17,7 @@ PR2 version | Date | Who | Major group updated
 |   | |  | Sequences with N removed  
 |   | |  | Sequences not in GenBank removed  
 4.3 | 04/09/2016 | D. Vaulot | Chlorophyta  
+|   | |  | Version made public on Figshare 
 4.2 | 13/04/2016 | B.Edvardsen | Haptophyta assignations corrected  
 4.1 | 23/10/2015 | M.Tragin | RCC Chlorophyta  
 4.0 | 21/10/2015 | B. Edvardsen | Haptophyta  
