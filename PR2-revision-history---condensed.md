@@ -15,7 +15,8 @@ PR2 version | Date | Who | Major group updated
 |   | |  | Correct minor dinoflagellates taxonomy (Karlodinium)  
 4.4 | 10/11/2016 | D. Vaulot | Bolidophyceae corrected according to Ichinomya et al. 2016  
 |   | |  | Sequences with N removed  
-|   | |  | Sequences not in GenBank removed  
+|   | |  | Sequences not in GenBank removed 
+|   | |  | Database transferred to GitHub  
 4.3 | 04/09/2016 | D. Vaulot | Chlorophyta  
 |   | |  | Version made public on Figshare 
 4.2 | 13/04/2016 | B.Edvardsen | Haptophyta assignations corrected  
