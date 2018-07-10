@@ -1,7 +1,16 @@
 
+## Version 4.11.1 (not released yet)
+**Annotators** : Daniel Vaulot    
+**Date** : planned August 2018  
+
+#### Chlorophyta
+* Orders Prasinococcales and Palmophyllales incorporated into class [Palmophyllophyceae](http://www.algaebase.org/browse/taxonomy/detail/?taxonid=p46841dcb7a325b00)
+
 ## Version 4.10.0
-Incorporate data from original PR2 database from L. Guillou  
-[R Processing steps](https://vaulot.github.io/pr2/PR2_update_4.10.0_pr2_original.html)
+* [R script used to update to 4.10.0](https://vaulot.github.io/pr2/PR2_update_4.10.0_pr2_original.html)
+
+#### Incorporate data from original PR2 database from L. Guillou  
+
 * 1102 PR2 sequences were longer than the corresponding GenBank sequences (see [Issue #6](https://github.com/vaulot/pr2_database/issues/6)).  Some of these sequences were recovered from the original PR2 database (from 2012) while some other were reextracted from the GenBank record.
 * 7 PR2 sequences that were identified as chimeras in the original PR2 database have been removed
 * 21537 PR2 sequences have been labelled as reference sequences from the original PR2 database.
@@ -29,7 +38,8 @@ The [wiki](https://github.com/vaulot/pr2_database/wiki/PR2-files) has also been 
 ## Version 4.9.0
 **Annotators** : Solenn Mordret, Roberta Piredda, Diana Sarno, SZN, Naples    
 **Date** : 20-02-2018   
-[R Processing steps](https://vaulot.github.io/pr2/PR2_update_4.9.0_DinoRef.html)
+* [R script used to update to 4.9.0](https://vaulot.github.io/pr2/PR2_update_4.9.0_DinoRef.html)
+
 #### Dinoflagellata
 * Division : "Dinophyta" changed to "Dinoflagellata"  
 * Number of taxa edited : 557
