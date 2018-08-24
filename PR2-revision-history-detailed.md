@@ -1,11 +1,23 @@
 
 ## Version 4.11.1 (not released yet)
-**Annotators** : Daniel Vaulot    
+**Annotators** : Daniel Vaulot, Adriana Lopes dos Santos    
 **Date** : planned October 2018  
+
+### Database changes
+* Database is now available as a R datafile and 
+* Remove sequences shorter than 500 bp - 173 sequences affected
+
 #### Bug fixes
 * Correct some Genbank clone information (`gb-clone`) that were wrongly formatted as dates (e.g. `07-02` was mis-labelled as `jul.-02`).
+* Correct PR2 accession numbers, start, end and label - 1170 sequences affected
+* GenBank entries with 2 PR2 sequences and different taxonomy: 4 sequences corrected and 2 removed (AF245249, AY706334, FJ848510, JF276416, KM020045, KM020071)
+
 #### Chlorophyta
-* Orders Prasinococcales and Palmophyllales incorporated into class [Palmophyllophyceae](http://www.algaebase.org/browse/taxonomy/detail/?taxonid=p46841dcb7a325b00)
+* Orders Prasinococcales and Palmophyllales incorporated into class [Palmophyllophyceae](http://www.algaebase.org/browse/taxonomy/detail/?taxonid=p46841dcb7a325b00).
+* Prasinophytes clade VII moved to the two newly created classes: Chloropicophyceae and Picocystophycaeae (Lopes dos Santos et al. 2018).
+
+#### References used
+* [Lopes dos Santos, A., Pollina, T., Gourvil, P., Corre, E., Marie, D., Garrido, J.L., Rodríguez, F. et al. 2017. Chloropicophyceae, a new class of picophytoplanktonic prasinophytes. Sci. Rep. 7:14019.)](http://www.nature.com/articles/s41598-017-12412-5)
 
 ## Version 4.10.0
 * [R script used to update to 4.10.0](https://vaulot.github.io/pr2/PR2_update_4.10.0_pr2_original.html)
