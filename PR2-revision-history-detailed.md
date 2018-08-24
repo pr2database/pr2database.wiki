@@ -17,7 +17,7 @@
 * Prasinophytes clade VII moved to the two newly created classes: Chloropicophyceae and Picocystophycaeae (Lopes dos Santos et al. 2018).
 
 #### References used
-* [Lopes dos Santos, A., Pollina, T., Gourvil, P., Corre, E., Marie, D., Garrido, J.L., Rodríguez, F. et al. 2017. Chloropicophyceae, a new class of picophytoplanktonic prasinophytes. Sci. Rep. 7:14019.)](http://www.nature.com/articles/s41598-017-12412-5)
+* [Lopes dos Santos, A., Pollina, T., Gourvil, P., Corre, E., Marie, D., Garrido, J.L., Rodríguez, F. et al. 2017. Chloropicophyceae, a new class of picophytoplanktonic prasinophytes. Sci. Rep. 7:14019.](http://www.nature.com/articles/s41598-017-12412-5)
 
 ## Version 4.10.0
 * [R script used to update to 4.10.0](https://vaulot.github.io/pr2/PR2_update_4.10.0_pr2_original.html)
