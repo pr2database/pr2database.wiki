@@ -7,22 +7,22 @@
 * Database is now available as a R datafile and 
 * Remove sequences shorter than 500 bp - 173 sequences affected
 
-#### Bug fixes
+### Bug fixes
 * Correct some Genbank clone information (`gb-clone`) that were wrongly formatted as dates (e.g. `07-02` was mis-labelled as `jul.-02`).
 * Correct PR2 accession numbers, start, end and label - 1170 sequences affected
 * GenBank entries with 2 PR2 sequences and different taxonomy: 4 sequences corrected and 2 removed (AF245249, AY706334, FJ848510, JF276416, KM020045, KM020071)
 
-#### Chlorophyta
+### Chlorophyta
 * Orders Prasinococcales and Palmophyllales incorporated into class [Palmophyllophyceae](http://www.algaebase.org/browse/taxonomy/detail/?taxonid=p46841dcb7a325b00).
-* Prasinophytes clade VII moved to the two newly created classes: Chloropicophyceae and Picocystophycaeae (Lopes dos Santos et al. 2018).
+* Prasinophytes clade VII moved to the two newly created classes: Chloropicophyceae and Picocystophycaeae ([Lopes dos Santos et al. 2018](http://www.nature.com/articles/s41598-017-12412-5)).
 
-#### References used
+### References
 * [Lopes dos Santos, A., Pollina, T., Gourvil, P., Corre, E., Marie, D., Garrido, J.L., Rodríguez, F. et al. 2017. Chloropicophyceae, a new class of picophytoplanktonic prasinophytes. Sci. Rep. 7:14019.](http://www.nature.com/articles/s41598-017-12412-5)
 
 ## Version 4.10.0
 * [R script used to update to 4.10.0](https://vaulot.github.io/pr2/PR2_update_4.10.0_pr2_original.html)
 
-#### Incorporate data from original PR2 database from L. Guillou  
+### Incorporate data from original PR2 database from L. Guillou  
 
 * 1102 PR2 sequences were longer than the corresponding GenBank sequences (see [Issue #6](https://github.com/vaulot/pr2_database/issues/6)).  Some of these sequences were recovered from the original PR2 database (from 2012) while some other were reextracted from the GenBank record.
 * 7 PR2 sequences that were identified as chimeras in the original PR2 database have been removed
@@ -53,7 +53,9 @@ The [wiki](https://github.com/vaulot/pr2_database/wiki/PR2-files) has also been 
 **Date** : 20-02-2018   
 * [R script used to update to 4.9.0](https://vaulot.github.io/pr2/PR2_update_4.9.0_DinoRef.html)
 
-#### Dinoflagellata
+### Dinoflagellata
+Taxonomy edited following [Mordret et al. (2018)](https://vaulot.netlify.com/publication/2018-01-01_dinoref__a_curated_d/) .
+
 * Division : "Dinophyta" changed to "Dinoflagellata"  
 * Number of taxa edited : 557
 * Sequences with taxonomy verified and/or updated : 1564
@@ -62,19 +64,18 @@ The [wiki](https://github.com/vaulot/pr2_database/wiki/PR2-files) has also been 
 
 A set of 1657 sequences have been labelled as **references** for dinoflagellates.
 
-This upgrade is described in the following paper which has been accepted for publication :
-
-> Mordret, S., Piredda, R., Vaulot, D., Montresor, M., Kooistra, W.H.C.F., and Sarno, D. (2018) DinoREF: a curated dinoflagellate (Dinophyceae) reference database for the 18S rRNA gene. Mol. Ecol. Resour. in press:
+### References
+[Mordret, S., Piredda, R., Vaulot, D., Montresor, M., Kooistra, W.H.C.F. & Sarno, D. 2018. DINOREF : A curated dinoflagellate (Dinophyceae) reference database for the 18S rRNA gene. Mol. Ecol. Resour. 18:974–87.](https://vaulot.netlify.com/publication/2018-01-01_dinoref__a_curated_d/) 
 
 ## Version 4.8.0  
 **Annotators** : "Martina Strittmatter" <mstrittmatter@sb-roscoff.fr>  
 **Date** : 06-02-2018
 
-#### Cercozoa
+### Cercozoa
 * Taxonomy updated : 12 sequences
 * Added : 16 sequences
 
-#### Perkinsea
+### Perkinsea
 * Taxonomy updated : 2 sequences
 
 
@@ -130,7 +131,7 @@ contains the whole PR2 database as flat file (sequence, assignation, metadata)
    + Choreotrichida - 14
    + Strombidiida - 46
    + Tintinnida – 123
-##### References :
+##### References
 * Agatha, S. and Strüder-Kypke, M.C. (2014) What Morphology and Molecules Tell Us about the Evolution of Oligotrichea (Alveolata, Ciliophora). Acta Protozool. 2014: 7790.
 * Bachy, C., Gómez, F., López-García, P., Dolan, J.R., and Moreira, D. (2012) Molecular Phylogeny of Tintinnid Ciliates (Tintinnida, Ciliophora). Protist 163: 873–887.
 * Kazama, T., Ishida, S., Shimano, S., and Urabe, J. (2012) Discrepancy between conventional morphological systematics and nuclear phylogeny of tintinnids (Ciliophora: Choreotrichia). Plankton Benthos Res. Jt. J. Plankton Soc. Jpn. Jpn. Assoc. Benthol. 7: 111–125.
@@ -229,13 +230,13 @@ contains the whole PR2 database as flat file (sequence, assignation, metadata)
 **Annotators** : Bente Edvardsen (Oslo)  
 **Date** : 21-10-2015
 ### Haptophyta 
-* Taxonomy updated according to Edvardsen, B., Egge, E. S., and Vaulot, D. (2016). Diversity and distribution of haptophytes revealed by environmental sequencing and metabarcoding – a review. Perspect. Phycol. 3, 77–91. doi:10.1127/pip/2016/0052.
+* Taxonomy updated according to [Edvardsen, B., Egge, E. S., and Vaulot, D. (2016). Diversity and distribution of haptophytes revealed by environmental sequencing and metabarcoding – a review. Perspect. Phycol. 3, 77–91. doi:10.1127/pip/2016/0052](https://vaulot.netlify.com/publication/2016-01-01_diversity_and_distri/).
 
 ## Version 3.0.0
 **Annotators** : Margot Tragin (Roscoff)  
 **Date** : 14-09-2015
 ### Chlorophyta
-* Corrections of Taxonomical Affilation
+* Corrections of Taxonomical Affilation according to [Tragin et al. 2016](https://vaulot.netlify.com/publication/2016-01-01_diversity_and_ecolog/)
    + 1225 (on 8777) taxonomical assignations modified 
    + Name class Prasino-clade-I corrected in in Prasino-clade-9
    + 3 sequences of Nephroselmidophyceae reassigned to Prasino-clade-VIII: 
@@ -243,6 +244,10 @@ contains the whole PR2 database as flat file (sequence, assignation, metadata)
      - EU143505
      - EU143506
    + Ulvophyceae, Trebouxiophyceae and Chlorophyceae taxonomical assignation not checked
+
+#### Reference
+[Tragin, M., Lopes dos Santos, A., Christen, R. & Vaulot, D. 2016. Diversity and ecology of green microalgae in marine systems: an overview based on 18S rRNA gene sequences. Perspect. Phycol. 3:141–54.](https://vaulot.netlify.com/publication/2016-01-01_diversity_and_ecolog/)
+  
    
 ### Chimera
 * 76 sequences tagged as chimera and removed from the mothur files but not from the Access database
