@@ -1,8 +1,9 @@
 
 ## Version 4.11.1 (not released yet)
 **Annotators** : Daniel Vaulot    
-**Date** : planned August 2018  
-
+**Date** : planned October 2018  
+#### Bug fixes
+* Correct some Genbank clone information (`gb-clone`) that were wrongly formatted as dates (e.g. 07-02 was mis-labelled as jul.-02).
 #### Chlorophyta
 * Orders Prasinococcales and Palmophyllales incorporated into class [Palmophyllophyceae](http://www.algaebase.org/browse/taxonomy/detail/?taxonid=p46841dcb7a325b00)
 
