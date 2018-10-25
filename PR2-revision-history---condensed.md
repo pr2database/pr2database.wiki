@@ -2,6 +2,8 @@
 
 PR2 version | Date | Who | Major group updated  
 --- | --- | --- | ---  
+4.11 | planned | D. Vaulot | Various bug fixes. Remove sequences shorter than 500 bp
+|   | | A. Lopes dos Santos | Chlorophyta - Three new classes introducted (Chloropicophyceae, Picocystophyceae,  Palmophyllophyceae) 
 4.10 | 07/03/2018 | D. Vaulot | Fixing artefactual sequences, removing chimeras and labelling reference sequences
 4.9 | 20/02/2018 | Solenn Mordret, Roberta Piredda, Diana Sarno | Dinophyceae - Incorporation of the DinoRef database (1564 sequences verified and updated, 213 added)
 4.8 | 06/02/2018 | Martina Strittmatter | Cercozoa, Perkinsea (30 sequences)
