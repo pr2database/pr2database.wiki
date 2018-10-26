@@ -17,9 +17,14 @@
 * Prasinophytes clade VII moved to the two newly created classes: Chloropicophyceae and Picocystophycaeae - 198 sequences updated and 104 sequences added ([Lopes dos Santos et al. 2018](http://www.nature.com/articles/s41598-017-12412-5)).
 * Mamiellophyceae (_Micromonas_, _Ostreococcus_, _Mantoniella_) - 872 sequences updated and 8 sequences added ([Tragin and Vaulot 2018](https://www.biorxiv.org/content/early/2018/10/22/449298))
 
+### Ciliates (from [Eukref](http://eukref.org/))
+* Follows the publication of [Boscaro et al.](http://doi.wiley.com/10.1111/1462-2920.14264)
+* Sequences annotated by Eukref as either "low quality" (125) or "chimeras" (283) have been annotated and removed from PR2.
+
 ### References
 * [Lopes dos Santos, A., Pollina, T., Gourvil, P., Corre, E., Marie, D., Garrido, J.L., Rodríguez, F. et al. 2017. Chloropicophyceae, a new class of picophytoplanktonic prasinophytes. Sci. Rep. 7:14019.](http://www.nature.com/articles/s41598-017-12412-5)
 * [Tragin, M. & Vaulot, D. 2018. Novel diversity within marine Mamiellophyceae (Chlorophyta) unveiled by metabarcoding. bioRxiv.](https://www.biorxiv.org/content/early/2018/10/22/449298)
+* [Boscaro, V., Santoferrara, L.F., Zhang, Q., Gentekaki, E., Syberg-Olsen, M.J., del Campo, J. & Keeling, P.J. 2018. EukRef-Ciliophora: A manually curated, phylogeny-based database of small subunit rRNA gene sequences of ciliates. Environ. Microbiol.](http://doi.wiley.com/10.1111/1462-2920.14264)
 
 ## Version 4.10.0
 * [R script used to update to 4.10.0](https://vaulot.github.io/pr2/PR2_update_4.10.0_pr2_original.html)
