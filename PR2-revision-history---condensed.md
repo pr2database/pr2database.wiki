@@ -5,11 +5,12 @@ PR2 version | Date | Who | Major group updated
 4.11 | planned | D. Vaulot | Various bug fixes. Remove sequences shorter than 500 bp
 |   | | A. Lopes dos Santos | Chlorophyta - Three new classes introducted (Chloropicophyceae, Picocystophyceae,  Palmophyllophyceae) - 198 sequences updated and 104 sequences added
 |   | | D. Vaulot | Chlorophyta - Mamiellophyceae (_Micromonas_, _Ostreococcus_, _Mantoniella_) - 872 sequences updated and 8 sequences added
+|   | | Eukref - Eukref - Boscaro V. | Ciliophora - Except Spirotrichea - 4550 sequences updated,  2478 sequences added, 652 sequences removed
 4.10 | 07/03/2018 | D. Vaulot | Fixing artefactual sequences, removing chimeras and labelling reference sequences
 4.9 | 20/02/2018 | Solenn Mordret, Roberta Piredda, Diana Sarno | Dinophyceae - Incorporation of the DinoRef database (1564 sequences verified and updated, 213 added)
 4.8 | 06/02/2018 | Martina Strittmatter | Cercozoa, Perkinsea (30 sequences)
 |   | 04/11/2017|  | **Database transferred to GitHub** 
-4.7 | 27/09/2017 | C. Bachy, Wei-Ting Chen | Cilates (Sprirotrichea)
+4.7 | 27/09/2017 | C. Bachy, Wei-Ting Chen | Cilates (Spirotrichea)
 4.6 | 23/08/2017 | D. Vaulot | Bolidophyceae corrected according to Kuwata et al. 2017 (3 env clades)  
 |   |   |   | Pelagophyceae
 4.5 | 17/12/2016 | D. Vaulot | Correct inconsistencies in taxonomy  
