@@ -12,10 +12,16 @@
 * Correct PR2 accession numbers, start, end and label - 1170 sequences affected
 * GenBank entries with 2 PR2 sequences and different taxonomy: 4 sequences corrected and 2 removed (AF245249, AY706334, FJ848510, JF276416, KM020045, KM020071)
 
+* [R Script - PR2 update 4.11 - Management](https://vaulot.github.io/pr2/PR2_update_4.11.0_Misc.html)
+
+
 ### Chlorophyta
 * Orders Prasinococcales and Palmophyllales incorporated into class [Palmophyllophyceae](http://www.algaebase.org/browse/taxonomy/detail/?taxonid=p46841dcb7a325b00).
 * Prasinophytes clade VII moved to the two newly created classes: Chloropicophyceae and Picocystophycaeae - 198 sequences updated and 104 sequences added ([Lopes dos Santos et al. 2018](http://www.nature.com/articles/s41598-017-12412-5)).
 * Mamiellophyceae (_Micromonas_, _Ostreococcus_, _Mantoniella_) - 872 sequences updated and 8 sequences added ([Tragin and Vaulot 2018](https://www.biorxiv.org/content/early/2018/10/22/449298))
+
+* [R Script - PR2 update 4.11 - Chloropicophyceae](https://vaulot.github.io/pr2/PR2_update_4.11.0_Chloropicophyceae.html)
+* [R Script - PR2 update 4.11 - Mamiellophyceae](https://vaulot.github.io/pr2/PR2_update_4.11.0_Mamiellophyceae.html)
 
 ### Ciliates (from [Eukref](http://eukref.org/)) 
 
@@ -24,6 +30,8 @@
 * Sequences with taxonomy updated: 4550
 * New sequences added: 2478 sequences
 * Sequences removed (will need to be re-examined later) : 652
+
+* [R Script - PR2 update 4.11 - Ciliophora](https://vaulot.github.io/pr2/PR2_update_4.11.0_EukRef_Ciliates.html)
 
 ### References
 * [Lopes dos Santos, A., Pollina, T., Gourvil, P., Corre, E., Marie, D., Garrido, J.L., Rodríguez, F. et al. 2017. Chloropicophyceae, a new class of picophytoplanktonic prasinophytes. Sci. Rep. 7:14019.](http://www.nature.com/articles/s41598-017-12412-5)
