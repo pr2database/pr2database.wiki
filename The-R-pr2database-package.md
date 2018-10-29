@@ -38,49 +38,10 @@ The PR2 database is provided as a data frame (or a tibble). This is a join betwe
 ``` r
 library("pr2database")
 
-pr2
-#> # A tibble: 176,818 x 77
-#>    pr2_main_id pr2_accession genbank_accessi~ start   end label species
-#>          <int> <chr>         <chr>            <dbl> <dbl> <chr> <chr>  
-#>  1           6 AB353770.1.1~ AB353770             1  1740 U     Unruhd~
-#>  2           7 KC672520.1.1~ KC672520             1  1801 U     Leotio~
-#>  3           9 AB284159.1.1~ AB284159             1  1765 U     Protop~
-#>  4          11 AY123745.1.9~ AY123745             1   924 UC    Sordar~
-#>  5          12 FJ355953.1.1~ FJ355953             1  1907 U     Knufia~
-#>  6          14 U20610.1.104~ U20610               1  1040 U     Sticti~
-#>  7          15 EU174976.1.8~ EU174976             1   853 U     Sordar~
-#>  8          16 AJ875130.1.1~ AJ875130             1  1731 U     Enople~
-#>  9          17 AM235536.1.1~ AM235536             1  1627 U     Uromyr~
-#> 10          18 EU163792.1.1~ EU163792             1  1363 U     Tricho~
-#> # ... with 176,808 more rows, and 70 more variables: chimera <int>,
-#> #   chimera_remark <chr>, reference_sequence <int>, added_version <chr>,
-#> #   removed_version <chr>, edited_version <chr>, edited_by <chr>,
-#> #   edited_remark <chr>, remark <chr>, taxo_id <int>, kingdom <chr>,
-#> #   supergroup <chr>, division <chr>, class <chr>, order <chr>,
-#> #   family <chr>, genus <chr>, taxo_edited_version <chr>,
-#> #   taxo_edited_by <chr>, taxo_removed_version <chr>, taxo_remark <chr>,
-#> #   reference <chr>, seq_id <int>, sequence <chr>, sequence_length <int>,
-#> #   ambiguities <int>, pr2_metadata_id <int>, gb_date <chr>,
-#> #   gb_locus <chr>, gb_definition <chr>, gb_organism <chr>,
-#> #   gb_taxonomy <chr>, gb_strain <chr>, gb_culture_collection <chr>,
-#> #   gb_clone <chr>, gb_isolate <chr>, gb_isolation_source <chr>,
-#> #   gb_specimen_voucher <chr>, gb_host <chr>, gb_collection_date <chr>,
-#> #   gb_environmental_sample <chr>, gb_country <chr>, gb_lat_lon <chr>,
-#> #   gb_collected_by <chr>, gb_note <chr>, pubmed_id <int>,
-#> #   gb_publication <chr>, gb_authors <chr>, gb_journal <chr>,
-#> #   eukref_publication <chr>, eukref_authors <chr>, eukref_journal <chr>,
-#> #   eukref_name <chr>, eukref_source <chr>, eukref_env_material <chr>,
-#> #   eukref_env_biome <chr>, eukref_biotic_relationship <chr>,
-#> #   eukref_specific_host <chr>, eukref_geo_loc_name <chr>,
-#> #   eukref_notes <chr>, pr2_sample_type <chr>, pr2_sample_method <chr>,
-#> #   pr2_ocean <chr>, pr2_latitude <dbl>, pr2_longitude <dbl>,
-#> #   pr2_sequence_origin <chr>, pr2_size_fraction <chr>,
-#> #   pr2_size_fraction_min <dbl>, pr2_size_fraction_max <dbl>,
-#> #   metadata_remark <chr>
 data("pr2")
 
-print ("List of the different columns available - see the help of the package for information on each field")
-#> [1] "List of the different columns available - see the help of the package for information on each field"
+# List of the different columns available - see the help of the package for information on each field
+
 colnames(pr2)
 #>  [1] "pr2_main_id"                "pr2_accession"             
 #>  [3] "genbank_accession"          "start"                     
@@ -123,14 +84,79 @@ colnames(pr2)
 #> [77] "metadata_remark"
 ```
 
-Working the database
-====================
+Working with the database
+=========================
 
-The following examples makes use of the following libraries that need to installed
+Install and load the libraries
+------------------------------
+
+The following examples makes use of the specifc R libraries
+
+Install the libraries
 
 ``` r
 install.packages("dplyr")
 install.package("ggplot2")
+
+source("https://bioconductor.org/biocLite.R")
+biocLite("Biostrings")
+```
+
+Load the libraries
+
+``` r
+  library(dplyr)
+  library(Biostrings)
+#> Loading required package: BiocGenerics
+#> Loading required package: parallel
+#> 
+#> Attaching package: 'BiocGenerics'
+#> The following objects are masked from 'package:parallel':
+#> 
+#>     clusterApply, clusterApplyLB, clusterCall, clusterEvalQ,
+#>     clusterExport, clusterMap, parApply, parCapply, parLapply,
+#>     parLapplyLB, parRapply, parSapply, parSapplyLB
+#> The following objects are masked from 'package:dplyr':
+#> 
+#>     combine, intersect, setdiff, union
+#> The following objects are masked from 'package:stats':
+#> 
+#>     IQR, mad, sd, var, xtabs
+#> The following objects are masked from 'package:base':
+#> 
+#>     anyDuplicated, append, as.data.frame, basename, cbind,
+#>     colMeans, colnames, colSums, dirname, do.call, duplicated,
+#>     eval, evalq, Filter, Find, get, grep, grepl, intersect,
+#>     is.unsorted, lapply, lengths, Map, mapply, match, mget, order,
+#>     paste, pmax, pmax.int, pmin, pmin.int, Position, rank, rbind,
+#>     Reduce, rowMeans, rownames, rowSums, sapply, setdiff, sort,
+#>     table, tapply, union, unique, unsplit, which, which.max,
+#>     which.min
+#> Loading required package: S4Vectors
+#> Loading required package: stats4
+#> 
+#> Attaching package: 'S4Vectors'
+#> The following objects are masked from 'package:dplyr':
+#> 
+#>     first, rename
+#> The following object is masked from 'package:base':
+#> 
+#>     expand.grid
+#> Loading required package: IRanges
+#> 
+#> Attaching package: 'IRanges'
+#> The following objects are masked from 'package:dplyr':
+#> 
+#>     collapse, desc, slice
+#> The following object is masked from 'package:grDevices':
+#> 
+#>     windows
+#> Loading required package: XVector
+#> 
+#> Attaching package: 'Biostrings'
+#> The following object is masked from 'package:base':
+#> 
+#>     strsplit
 ```
 
 Selecting sequences from a specific taxon
@@ -139,38 +165,87 @@ Selecting sequences from a specific taxon
 We want to have all the available sequences for the Mamiellophyceae *Ostreococcus*
 
 ``` r
-  library(dplyr)
-#> Warning: package 'dplyr' was built under R version 3.5.1
-#> 
-#> Attaching package: 'dplyr'
-#> The following objects are masked from 'package:stats':
-#> 
-#>     filter, lag
-#> The following objects are masked from 'package:base':
-#> 
-#>     intersect, setdiff, setequal, union
+
 
   # Filter only the sequences for which the column genus contains Ostreococcus
-  pr2_ostreo <- pr2 %>% filter(genus == "Ostreococcus")
+  pr2_ostreo <- pr2 %>% dplyr::filter(genus == "Ostreococcus")
 
   # Select only the columns of interest
-  pr2_ostreo <- pr2_ostreo %>% select(genbank_accession, species, pr2_sample_type, 
-                                      pr2_latitude, pr2_longitude, sequence_length, sequence  )
+  pr2_ostreo <- pr2_ostreo %>% dplyr::select( genbank_accession, species, 
+                                              pr2_sample_type, gb_strain, gb_clone, 
+                                              pr2_latitude, pr2_longitude, 
+                                              sequence_length, sequence  )
   
   pr2_ostreo
-#> # A tibble: 293 x 7
-#>    genbank_accessi~ species pr2_sample_type pr2_latitude pr2_longitude
-#>    <chr>            <chr>   <chr>                  <dbl>         <dbl>
-#>  1 AF525872         Ostreo~ environmental           NA           NA   
-#>  2 EU562149         Ostreo~ environmental           NA           NA   
-#>  3 AY425309         Ostreo~ environmental           NA           NA   
-#>  4 GQ426346         Ostreo~ culture                 NA           NA   
-#>  5 KC583118         Ostreo~ environmental           NA           NA   
-#>  6 JN862906         Ostreo~ culture                 NA           NA   
-#>  7 JQ692065         Ostreo~ environmental          -43.3        -65.0 
-#>  8 FR874749         Ostreo~ environmental           60.3          5.22
-#>  9 FJ431431         Ostreo~ environmental           NA           NA   
-#> 10 EU561670         Ostreo~ environmental          -35.0         23.7 
-#> # ... with 283 more rows, and 2 more variables: sequence_length <int>,
-#> #   sequence <chr>
+#> # A tibble: 293 x 9
+#>    genbank_accessi~ species pr2_sample_type gb_strain gb_clone pr2_latitude
+#>    <chr>            <chr>   <chr>           <chr>     <chr>           <dbl>
+#>  1 AF525872         Ostreo~ environmental   <NA>      UEPACIp5         NA  
+#>  2 EU562149         Ostreo~ environmental   <NA>      IND2.6           NA  
+#>  3 AY425309         Ostreo~ environmental   <NA>      RA01041~         NA  
+#>  4 GQ426346         Ostreo~ culture         CB6       <NA>             NA  
+#>  5 KC583118         Ostreo~ environmental   <NA>      RS.12f.~         NA  
+#>  6 JN862906         Ostreo~ culture         BCC48000  <NA>             NA  
+#>  7 JQ692065         Ostreo~ environmental   <NA>      PUPF_60         -43.3
+#>  8 FR874749         Ostreo~ environmental   <NA>      1815F12          60.3
+#>  9 FJ431431         Ostreo~ environmental   <NA>      RA07100~         NA  
+#> 10 EU561670         Ostreo~ environmental   <NA>      IND1.11         -35.0
+#> # ... with 283 more rows, and 3 more variables: pr2_longitude <dbl>,
+#> #   sequence_length <int>, sequence <chr>
 ```
+
+Exporting the sequences to fasta
+--------------------------------
+
+This is easy done with the bioconductor package BioStrings
+
+``` r
+
+  # Constructing the sequence format 
+  seq_ostreo <- Biostrings::DNAStringSet(pr2_ostreo$sequence)
+
+  names(seq_ostreo) <- paste(pr2_ostreo$genbank_accession, pr2_ostreo$species,
+                             "strain",pr2_ostreo$gb_strain,
+                             "clone",pr2_ostreo$gb_clone, 
+                              sep="|")
+  
+  seq_ostreo
+#>   A DNAStringSet instance of length 293
+#>       width seq                                        names               
+#>   [1]  1766 ACCTGGTTGATCCTGCCAGT...TGAACCTGCAGAAGGATCA AF525872|Ostreoco...
+#>   [2]   836 AAAGCTCGTAGTCGGATTTT...GGGCCGCACGCGCGCTACA EU562149|Ostreoco...
+#>   [3]  1728 GCCAGTAGTCATATGCTTGT...AAGTCGTAACAAGGTTTCC AY425309|Ostreoco...
+#>   [4]  1652 AGCCATGCATGTCTAAGTAT...ATTACCGTGGGAAATTCGT GQ426346|Ostreoco...
+#>   [5]  1764 CCTGGTTGATCCTGCCAGTA...GTGAACCTGCAGAAGGATC KC583118|Ostreoco...
+#>   ...   ... ...
+#> [289]   610 CATCGTATATTTAGTTGTTG...CACGGGGAAACTTACCAGG KT878675|Ostreoco...
+#> [290]   671 GCTCGTAGTCGGACTTTGGC...TGGTGGAGTGATTTGTCTG KT860804|Ostreoco...
+#> [291]   550 TATTTAAGTTGTTGCAGTTA...TGACGGAAGGGCACCACCA KT860644|Ostreoco...
+#> [292]  1595 TGGCTCATTAAATCAGCAAT...GTTCGCCATTGGATTACCG KT860912|Ostreoco...
+#> [293]  1766 ACCTGGTTGATCCTGCCAGT...TGAACCTGCGGAAGGATCA CR954212|Ostreoco...
+    
+  # Saving as a fasta file
+  Biostrings::writeXStringSet(seq_ostreo, "examples/pr2_ostreo.fasta", width = 80)
+```
+
+    >AF525872|Ostreococcus_lucimarinus|strain|NA|clone|UEPACIp5
+    ACCTGGTTGATCCTGCCAGTAGTCATATGCTTGTCTCAAAGATTAAGCCATGCATGTCTAAGTATAAGCGTTATACTGTG
+    AAACTGCGAATGGCTCATTAAATCAGCAATAGTTTCTTTGGTGGTGTTTACTACTCGGATAACCGTAGTAATTCTAGAGC
+    TAATACGTGCGTAAATCCCGACTTCGGAAGGGACGTATTTATTAGATAAAGACCGACCTCGTTCTGCGGTGAATCATAAT
+    AACTTTACGGATCGTTGGCCTTGCGCCGGCGATGTTCCATTCAAATTTCTGCCCTATCAACTTTCGATGGTAGGATAGAG
+    GCCTACCATGGTGGTAACGGGTGACGGAGAATTAGGGTTCGATTCCGGAGAGGGAGCCTGAGAAACGGCTACCACATCCA
+    AGGAAGGCAGCAGGCGCGCAAATTACCCAATCCTGACACAGGGAGGTAGTGACAATAAATAACAATACCGGGCTTTTTCA
+    AGTCTGGTAATTGGAATGAGAACAATTTAAATCCCTTAACGAGGATCCATTGGAGGGCAAGTCTGGTGCCAGCAGCCGCG
+    GTAATTCCAGCTCCAATAGCGTATATTTAAGTTGTTGCAGTTAAAAAGCTCGTAGTCGGATTTTGGCTGAGAACGGTCGG
+    TCCGCCGTTAGGTGTGCACTGACTGGTCTCAGCTTCCTGGTGAGGAGGTGTGCTTTATCGCCACTTAGTCACCGTGGTTA
+    CTTTGAAAAAATTAGAGTGTTCAAAGCGGGCTTACGCTTGAATATATTAGCATGGAATAACACCATAGGACTCCTGTCCT
+    ATTTCGTTGGTCTCGGGACGGGAGTAATGATTAAGAGGAACAGTTGGGGGCATTCGTATTTCATTGTCAGAGGTGAAATT
+    CTTGGATTTATGAAAGACGAACTTCTGCGAAAGCATTTGCC...
+    >EU562149|Ostreococcus_lucimarinus|strain|NA|clone|IND2.6
+    AAAGCTCGTAGTCGGATTTTGGCTGAGAACGGTCGGTCCGCCGTTAGGTGTGCACTGACTGGTCTCAGCTTCCTGGTGAG
+    GAGGTGTGCTTCATCGCCACTTAGTCACCGTGGTTACTTTGAAAAAATTAGAGTGTTCAAAGCGGGCTTACGCTTGAATA
+    TATTAGCATGGAATAACACCATAGGACTCCTGTCCTATTTCGTTGGTCTCGGGACGGGAGTAATGATTAAGATGAACAGT
+    TGGGGGCATTCGTATTTCATTGTCAGAGGTGAAATTCTTGGATTT...
+    >AY425309|Ostreococcus_lucimarinus|strain|NA|clone|RA010412.39
+    GCCAGTAGTCATATGCTTGTCTCAAAGATTAAGCCATGCATGTCTAAGTATAAGCGTTATACTGTGAAACTGCGAATGGC
+    TCATTAAATCAGCAATAGTTTCTTTGGTGGTGTTTACTACTCGGATAACCGT...
