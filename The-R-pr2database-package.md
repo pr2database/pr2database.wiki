@@ -107,56 +107,6 @@ Load the libraries
 ``` r
   library(dplyr)
   library(Biostrings)
-#> Loading required package: BiocGenerics
-#> Loading required package: parallel
-#> 
-#> Attaching package: 'BiocGenerics'
-#> The following objects are masked from 'package:parallel':
-#> 
-#>     clusterApply, clusterApplyLB, clusterCall, clusterEvalQ,
-#>     clusterExport, clusterMap, parApply, parCapply, parLapply,
-#>     parLapplyLB, parRapply, parSapply, parSapplyLB
-#> The following objects are masked from 'package:dplyr':
-#> 
-#>     combine, intersect, setdiff, union
-#> The following objects are masked from 'package:stats':
-#> 
-#>     IQR, mad, sd, var, xtabs
-#> The following objects are masked from 'package:base':
-#> 
-#>     anyDuplicated, append, as.data.frame, basename, cbind,
-#>     colMeans, colnames, colSums, dirname, do.call, duplicated,
-#>     eval, evalq, Filter, Find, get, grep, grepl, intersect,
-#>     is.unsorted, lapply, lengths, Map, mapply, match, mget, order,
-#>     paste, pmax, pmax.int, pmin, pmin.int, Position, rank, rbind,
-#>     Reduce, rowMeans, rownames, rowSums, sapply, setdiff, sort,
-#>     table, tapply, union, unique, unsplit, which, which.max,
-#>     which.min
-#> Loading required package: S4Vectors
-#> Loading required package: stats4
-#> 
-#> Attaching package: 'S4Vectors'
-#> The following objects are masked from 'package:dplyr':
-#> 
-#>     first, rename
-#> The following object is masked from 'package:base':
-#> 
-#>     expand.grid
-#> Loading required package: IRanges
-#> 
-#> Attaching package: 'IRanges'
-#> The following objects are masked from 'package:dplyr':
-#> 
-#>     collapse, desc, slice
-#> The following object is masked from 'package:grDevices':
-#> 
-#>     windows
-#> Loading required package: XVector
-#> 
-#> Attaching package: 'Biostrings'
-#> The following object is masked from 'package:base':
-#> 
-#>     strsplit
 ```
 
 Selecting sequences from a specific taxon
@@ -201,14 +151,19 @@ This is easy done with the bioconductor package BioStrings
 
 ``` r
 
-  # Constructing the sequence format 
+  # Importing the sequence in a Biostring set 
+
   seq_ostreo <- Biostrings::DNAStringSet(pr2_ostreo$sequence)
+
+  # Constructing the name of each sequecne (the first line of the fasta file)
+  # using the genbank accession, species name, strain name and clone name
 
   names(seq_ostreo) <- paste(pr2_ostreo$genbank_accession, pr2_ostreo$species,
                              "strain",pr2_ostreo$gb_strain,
                              "clone",pr2_ostreo$gb_clone, 
                               sep="|")
-  
+
+  # Displaying the Biostring set
   seq_ostreo
 #>   A DNAStringSet instance of length 293
 #>       width seq                                        names               
@@ -224,23 +179,16 @@ This is easy done with the bioconductor package BioStrings
 #> [292]  1595 TGGCTCATTAAATCAGCAAT...GTTCGCCATTGGATTACCG KT860912|Ostreoco...
 #> [293]  1766 ACCTGGTTGATCCTGCCAGT...TGAACCTGCGGAAGGATCA CR954212|Ostreoco...
     
-  # Saving as a fasta file
+  # Saving the sequences as a fasta file
   Biostrings::writeXStringSet(seq_ostreo, "examples/pr2_ostreo.fasta", width = 80)
 ```
+
+The fasta file will looks as follows
 
     >AF525872|Ostreococcus_lucimarinus|strain|NA|clone|UEPACIp5
     ACCTGGTTGATCCTGCCAGTAGTCATATGCTTGTCTCAAAGATTAAGCCATGCATGTCTAAGTATAAGCGTTATACTGTG
     AAACTGCGAATGGCTCATTAAATCAGCAATAGTTTCTTTGGTGGTGTTTACTACTCGGATAACCGTAGTAATTCTAGAGC
-    TAATACGTGCGTAAATCCCGACTTCGGAAGGGACGTATTTATTAGATAAAGACCGACCTCGTTCTGCGGTGAATCATAAT
-    AACTTTACGGATCGTTGGCCTTGCGCCGGCGATGTTCCATTCAAATTTCTGCCCTATCAACTTTCGATGGTAGGATAGAG
-    GCCTACCATGGTGGTAACGGGTGACGGAGAATTAGGGTTCGATTCCGGAGAGGGAGCCTGAGAAACGGCTACCACATCCA
-    AGGAAGGCAGCAGGCGCGCAAATTACCCAATCCTGACACAGGGAGGTAGTGACAATAAATAACAATACCGGGCTTTTTCA
-    AGTCTGGTAATTGGAATGAGAACAATTTAAATCCCTTAACGAGGATCCATTGGAGGGCAAGTCTGGTGCCAGCAGCCGCG
-    GTAATTCCAGCTCCAATAGCGTATATTTAAGTTGTTGCAGTTAAAAAGCTCGTAGTCGGATTTTGGCTGAGAACGGTCGG
-    TCCGCCGTTAGGTGTGCACTGACTGGTCTCAGCTTCCTGGTGAGGAGGTGTGCTTTATCGCCACTTAGTCACCGTGGTTA
-    CTTTGAAAAAATTAGAGTGTTCAAAGCGGGCTTACGCTTGAATATATTAGCATGGAATAACACCATAGGACTCCTGTCCT
-    ATTTCGTTGGTCTCGGGACGGGAGTAATGATTAAGAGGAACAGTTGGGGGCATTCGTATTTCATTGTCAGAGGTGAAATT
-    CTTGGATTTATGAAAGACGAACTTCTGCGAAAGCATTTGCC...
+    TAATACGTGCGTAAATCCCGACTTCGGAAGGGACGTATTTATTAGATAAAGACCG...
     >EU562149|Ostreococcus_lucimarinus|strain|NA|clone|IND2.6
     AAAGCTCGTAGTCGGATTTTGGCTGAGAACGGTCGGTCCGCCGTTAGGTGTGCACTGACTGGTCTCAGCTTCCTGGTGAG
     GAGGTGTGCTTCATCGCCACTTAGTCACCGTGGTTACTTTGAAAAAATTAGAGTGTTCAAAGCGGGCTTACGCTTGAATA
