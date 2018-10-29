@@ -5,6 +5,7 @@ Welcome to the PR2 database wiki!
 * [PR2 database structure](https://github.com/vaulot/pr2_database/wiki/PR2-structure)
 * [PR2 statistics](https://vaulot.github.io/pr2/PR2_analysis.html)
 * [PR2 files provided](https://github.com/vaulot/pr2_database/wiki/PR2-files)
+* [The R pr2database package](https://github.com/vaulot/pr2database/wiki/The-R-pr2database-package)
 * [Papers citing PR2](https://github.com/vaulot/pr2_database/wiki/Papers-citing-PR2)
 
 # Releases
