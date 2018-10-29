@@ -1,6 +1,6 @@
 
 ## Version 4.11.0 (not released yet)
-**Annotators** : Daniel Vaulot, Adriana Lopes dos Santos, V. Boscaro (Eukref)     
+**Annotators** : Daniel Vaulot, Adriana Lopes dos Santos, Vittorio Boscaro (Eukref)     
 **Date** : planned October 2018  
 
 ### Database changes
