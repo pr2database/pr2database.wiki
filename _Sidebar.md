@@ -1,4 +1,5 @@
-<img src="https://github.com/vaulot/pr2_database/blob/master/img/pr2_logo.png" width="30%" style="display: block; margin: auto;" />
+<img src="https://github.com/vaulot/pr2_database/blob/master/img/pr2_logo.png" width="40%" style="display: block; margin: auto;" />
+
 
 [Home](https://github.com/vaulot/pr2_database/wiki/Home)
 ###  PR2 information
