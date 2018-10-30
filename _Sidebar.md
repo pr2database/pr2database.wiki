@@ -1,3 +1,4 @@
+<img src="https://github.com/vaulot/pr2_database/blob/master/img/pr2_logo.png" width="10%" style="display: block; margin: auto;" />
 [Home](https://github.com/vaulot/pr2_database/wiki/Home)
 ###  PR2 information
 * [Slide presentation](https://speakerdeck.com/vaulot/pr2-18s-rrna-sequence-database)
