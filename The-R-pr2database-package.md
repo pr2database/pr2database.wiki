@@ -1,6 +1,3 @@
-Aim
-===
-
 The PR2 database is now provided as a R package
 
 Installation
