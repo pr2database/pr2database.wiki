@@ -209,7 +209,7 @@ Doing an histogram of the sequence length
     ggtitle("Ostreococcus lucimarinus")
 ```
 
-![](img/sequence_histogram-1.png)
+![](https://github.com/vaulot/pr2_database/blob/master/img/sequence_histogram-1.png)
 
 Drawing a map of sequence locations
 -----------------------------------
@@ -225,4 +225,4 @@ Drawing a map of sequence locations
     ggtitle("Ostreococcus lucimarinus")
 ```
 
-![](img/sequence_map-1.png)
+![](https://github.com/vaulot/pr2_database/blob/master/img/sequence_map-1.png)
