@@ -1,7 +1,7 @@
 
-## Version 4.11.0 (not released yet)
+## Version 4.11.0 
 **Annotators** : Daniel Vaulot, Adriana Lopes dos Santos, Vittorio Boscaro (Eukref)     
-**Date** : planned October 2018  
+**Date** : 30 October 2018  
 
 ### Database changes
 * Database is now available as a R datafile and 
