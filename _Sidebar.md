@@ -2,15 +2,15 @@
 
 
 [Home](https://github.com/vaulot/pr2_database/wiki/Home)
-###  PR2 information
+###  PR<sup>2</sup> information
 * [Slide presentation](https://speakerdeck.com/vaulot/pr2-18s-rrna-sequence-database)
 * [Database structure](https://github.com/vaulot/pr2_database/wiki/PR2-structure)
 * [Statistics](https://vaulot.github.io/pr2/PR2_analysis.html)
 * [Files provided](https://github.com/vaulot/pr2_database/wiki/PR2-files)
 * [The R pr2database package](https://github.com/vaulot/pr2database/wiki/The-R-pr2database-package)
-* [Papers citing PR2](https://github.com/vaulot/pr2_database/wiki/Papers-citing-PR2)
+* [Papers citing PR<sup>2</sup>](https://github.com/vaulot/pr2_database/wiki/Papers-citing-PR2)
 
-### PR2 releases
+### PR<sup>2</sup> releases
 * [Latest release](https://github.com/vaulot/pr2_database/releases)
 * Revision history
      * [condensed](https://github.com/vaulot/pr2_database/wiki/PR2-revision-history---condensed)
