@@ -2,7 +2,7 @@
 
 PR2 version | Date | Who | Major group updated  
 --- | --- | --- | ---  
-4.11 | planned | D. Vaulot | Various bug fixes. Remove sequences shorter than 500 bp
+4.11 | 30/10/2018 | D. Vaulot | Various bug fixes. Remove sequences shorter than 500 bp
 |   | | A. Lopes dos Santos | Chlorophyta - Three new classes introducted (Chloropicophyceae, Picocystophyceae,  Palmophyllophyceae) - 198 sequences updated and 104 sequences added
 |   | | D. Vaulot | Chlorophyta - Mamiellophyceae (_Micromonas_, _Ostreococcus_, _Mantoniella_) - 872 sequences updated and 8 sequences added
 |   | | Eukref - V. Boscaro | Ciliophora - Except Spirotrichea - 4550 sequences updated,  2478 sequences added, 652 sequences removed
