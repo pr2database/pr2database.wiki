@@ -40,6 +40,7 @@ taxo | kingdom -> species, editing history |  linked to pr2_main by species
 
 PR2 version | Table | Field | Action | Comment  
 --- | --- | --- | ---  | ---
+4.12 | pr2_metadata | eukref_publication eukref_authors eukref_journal merged into gb_publication gb_authors gb_journal | M | Merging
 4.11 | pr2_metadata | eukref_publication eukref_authors eukref_journal eukref_notes | A | Added
 4.11 | pr2_metadata | pr2_xxx | M | fields annotated by Eukref renamed back to eukref_xxx
 4.11  | pr2_main | taxo_id | R | not used anymore since linked is done by species (this will be probably reinstated later on a different form using a different format for the taxonomy table).
