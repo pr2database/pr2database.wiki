@@ -40,11 +40,11 @@ taxo | kingdom -> species, editing history |  linked to pr2_main by species
 
 PR2 version | Table | Field | Action | Comment  
 --- | --- | --- | ---  | ---
-4.12 | pr2_metadata | gb_reference | A |  Contains the whole REFERENCE field from GenBank
-4.12 | pr2_metadata | eukref_publication eukref_authors eukref_journal | M |  Merged into gb_publication, gb_authors, gb_journal
-4.11 | pr2_metadata | eukref_publication eukref_authors eukref_journal eukref_notes | A | Added
-4.11 | pr2_metadata | pr2_xxx | M | fields annotated by Eukref renamed back to eukref_xxx
-4.11  | pr2_main | taxo_id | R | not used anymore since linked is done by species (this will be probably reinstated later on a different form using a different format for the taxonomy table).
+4.11.1 | pr2_metadata | gb_reference | A |  Contains the whole REFERENCE field from GenBank
+4.11.1 | pr2_metadata | eukref_publication eukref_authors eukref_journal | M |  Merged into gb_publication, gb_authors, gb_journal
+4.11.0 | pr2_metadata | eukref_publication eukref_authors eukref_journal eukref_notes | A | Added
+4.11.0 | pr2_metadata | pr2_xxx | M | fields annotated by Eukref renamed back to eukref_xxx
+4.11.0  | pr2_main | taxo_id | R | not used anymore since linked is done by species (this will be probably reinstated later on a different form using a different format for the taxonomy table).
 4.9 | pr2_metadata | eukref_xxx | M | renamed to pr2_xxx to reflect the fact that these fields will also be updated independantly of EukRef
 4.9 | pr2_main | reference_sequence | A | designate sequences that can be used as reference e.g. for alignment  
 4.8 | pr2_main, taxo | xx_date (e.g. edited_date) | R | redundant with xx_version (e.g. edited_version) fields  
