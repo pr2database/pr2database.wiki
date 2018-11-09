@@ -1,5 +1,5 @@
 ## Version 4.11.1 
-**Mostly small changes and bug fixes**
+**Mostly small changes and bug fixes**    
 **Date** : planned December 2018
 
 ### Database changes
