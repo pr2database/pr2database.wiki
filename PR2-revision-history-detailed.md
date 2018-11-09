@@ -1,3 +1,15 @@
+## Version 4.11.1 
+**Mostly small changes and bug fixes**
+**Date** : planned December 2018
+
+### Database changes
+* Fields eukref_publication, eukref_authors, eukref_journal merged into  gb_publication, gb_authors, gb_journal
+* Field gb_reference added
+
+### Bug fixes
+* 1 sequence duplicated removed GU824068.1.1173_U
+* Sequence KT860933 shorted because end bad
+
 
 ## Version 4.11.0 
 **Annotators** : Daniel Vaulot, Adriana Lopes dos Santos, Vittorio Boscaro (Eukref)     
