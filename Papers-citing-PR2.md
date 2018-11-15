@@ -1,4 +1,4 @@
-Total number : **215**
+Total number : **223**
 
 ![pr2 database structure](https://github.com/vaulot/pr2_database/blob/master/img/pr2_citations_years.jpg)
 
