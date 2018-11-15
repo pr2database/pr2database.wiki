@@ -1,4 +1,6 @@
-Total number : **206**
+Total number : **215**
+
+![pr2 database structure](https://github.com/vaulot/pr2_database/blob/master/img/pr2_citations_years.jpg)
 
 1. Aguilar, M., Richardson, E., Tan, B., Walker, G., Dunfield, P.F., Bass, D., Nesbo, C. et al. 2016. Next-generation Sequencing Assessment of Eukaryotic Diversity in Oil Sands Tailings Ponds Sediments and Surface Water. J. Eukaryot. Microbiol. 63:732–43.
 1. Alves-de-Souza, C., Benevides, T.S., Santos, J.B.O., Von Dassow, P., Guillou, L. & Menezes, M. 2017. Does environmental heterogeneity explain temporal β diversity of small eukaryotic phytoplankton? Example from a tropical eutrophic coastal lagoon. J. Plankton Res. in press:1–17.
