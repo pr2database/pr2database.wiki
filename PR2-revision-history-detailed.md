@@ -8,7 +8,7 @@
 
 ### Bug fixes
 * 1 sequence duplicated removed GU824068.1.1173_U
-* Sequence KT860933 shorted because end bad
+* Sequence KT860933 shortened because end bad
 
 
 ## Version 4.11.0 
