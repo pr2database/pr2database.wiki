@@ -1,6 +1,6 @@
 ## Version 4.11.1 
 **Mostly small changes and bug fixes**    
-**Date** : planned December 2018
+**Date** : 13 December 2018
 
 ### Database changes
 * Fields eukref_publication, eukref_authors, eukref_journal merged into  gb_publication, gb_authors, gb_journal
