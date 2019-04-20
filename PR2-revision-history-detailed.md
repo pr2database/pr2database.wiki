@@ -7,7 +7,7 @@
 ### Bug fixes
 
 ### Chlorophyta
-* Mamiellophyceae (_Micromonas_) - Clades changed according to [Tragin and Vaulot 2019](https://www.biorxiv.org/content/early/2018/10/22/449298)
+* Mamiellophyceae (_Micromonas_) - Clades changed according to [Tragin and Vaulot 2019](https://www.nature.com/articles/s41598-019-41680-6)
 
 
 ## Version 4.11.1 
