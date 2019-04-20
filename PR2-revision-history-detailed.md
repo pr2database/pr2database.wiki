@@ -1,3 +1,15 @@
+## Version 4.12.0 (not yet released)
+**Annotators** : Daniel Vaulot    
+**Date planned** : May 2019  
+
+### Database changes
+
+### Bug fixes
+
+### Chlorophyta
+* Mamiellophyceae (_Micromonas_) - Clades changed according to [Tragin and Vaulot 2019](https://www.biorxiv.org/content/early/2018/10/22/449298)
+
+
 ## Version 4.11.1 
 **Mostly small changes and bug fixes**    
 **Date** : 13 December 2018
