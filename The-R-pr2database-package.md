@@ -30,7 +30,13 @@ devtools::install_github("vaulot/pr2database")
 Loading the database
 ====================
 
-The PR2 database is provided as a data frame (or a tibble). This is a join between the following tables: \* pr2\_main \* pr2\_taxonomy \* pr2\_sequence \* pr2\_metadata
+The PR2 database is provided as a data frame (or a tibble) called **pr2**. This is a join between the following tables: 
+* pr2\_main 
+* pr2\_taxonomy 
+* pr2\_sequence 
+* pr2\_metadata.  
+
+Starting from version 4.12.0 (released May 2019) a second data frame will be provided (**pr2_taxo**) which is the taxonomy table used by pr2.
 
 ``` r
 library("pr2database")
