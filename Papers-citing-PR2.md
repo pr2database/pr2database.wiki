@@ -1,8 +1,22 @@
-Total number : **223**
+Total number : **248**
 
 ![pr2 database structure](https://github.com/vaulot/pr2_database/blob/master/img/pr2_citations_years.jpg)
 
 ## 2019
+1. Boeuf, D., Edwards, B.R., Eppley, J.M., Hu, S.K., Poff, K.E., Romano, A.E., Caron, D.A. et al. 2019. Biological composition and microbial dynamics of sinking particulate organic matter at abyssal depths in the oligotrophic open ocean. Proc. Natl. Acad. Sci. 201903080.
+1. Wilschut, R.A., Geisen, S., Martens, H., Kostenko, O., Hollander, M., Hooven, F.C., Weser, C. et al. 2019. Latitudinal variation in soil nematode communities under climate warming‐related range‐expanding and native plants. Glob. Chang. Biol. gcb.14657.
+1. Ribeiro, H., Martins, A., Gonçalves, M., Guedes, M., Tomasino, M.P., Dias, N., Dias, A. et al. 2019. Development of an autonomous biosampler to capture in situ aquatic microbiomes. PLoS One. 14:e0216882.
+1. Liu, L., Chen, H., Liu, M., Yang, J.R., Xiao, P., Wilkinson, D.M. & Yang, J. 2019. Response of the eukaryotic plankton community to the cyanobacterial biomass cycle over 6 years in two subtropical reservoirs. ISME J.
+1. Giner, C.R., Balagué, V., Krabberød, A.K., Ferrera, I., Reñé, A., Garcés, E., Gasol, J.M. et al. 2019. Quantifying long‐term recurrence in planktonic microbial eukaryotes. Mol. Ecol. 28:923–35.
+1. Giner, C.R., Balagué, V., Pernice, M.C. & Duarte, C.M. 2019. Marked changes in diversity and relative activity of picoeukaryotes with depth in the global ocean. bioRxiv.
+1. Metz, S., Lopes dos Santos, A., Berman, M.C. & Bigeard, E. 2019. Diversity of photosynthetic picoeukaryotes in eutrophic shallow lakes as assessed by combining flow cytometry cell-sorting and high throughput sequencing. bioRxiv.
+P1. asulka, A., Hu, S.K., Countway, P.D., Coyne, K.J., Cary, S.C., Heidelberg, K.B. & Caron, D.A. 2019. <scp>SSU</scp> ‐ <scp>rRNA</scp> Gene Sequencing Survey of Benthic Microbial Eukaryotes from Guaymas Basin Hydrothermal Vent. J. Eukaryot. Microbiol. jeu.12711.
+1. Ramond, P., Sourisseau, M., Simon, N., Romac, S., Schmitt, S., Rigaut-Jalabert, F., Henry, N. et al. 2019. Coupling between taxonomic and functional diversity in protistan coastal communities. Environ. Microbiol.
+1. Adl, S.M., Bass, D., Lane, C.E., Lukeš, J., Schoch, C.L., Smirnov, A., Agatha, S. et al. 2019. Revisions to the Classification, Nomenclature, and Diversity of Eukaryotes. J. Eukaryot. Microbiol. 66:4–119.
+1. Moore, L.R., Huang, T., Ostrowski, M. & Mazard, S. 2019. Unicellular Cyanobacteria Are Important Components of Phytoplankton Communities in Australia ’ s Northern Oceanic Ecoregions. Front. Microbiol. 9:1–16.
+1. de Sousa, A.G.G., Tomasino, M.P., Duarte, P., Fernández-Méndez, M., Assmy, P., Ribeiro, H., Surkont, J. et al. 2019. Diversity and Composition of Pelagic Prokaryotic and Protist Communities in a Thin Arctic Sea-Ice Regime. Microb. Ecol.
+1. Faure, E., Not, F., Benoiston, A.-S., Labadie, K., Bittner, L. & Ayata, S.-D. 2019. Mixotrophic protists display contrasted biogeographies in the global ocean. ISME J.
+1. Angelakis, E., Bachar, D., Yasir, M., Musso, D., Djossou, F., Gaborit, B., Brah, S. et al. 2019. Treponema species enrich the gut microbiota of traditional rural populations but are absent from urban individuals. New Microbes New Infect. 27:14–21.
 1. Lupatini, M., Korthals, G.W., Roesch, L.F.W. & Kuramae, E.E. 2019. Long-term farming systems modulate multi-trophic responses. Sci. Total Environ. 646:480–90.
 
 ## 2018
