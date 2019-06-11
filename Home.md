@@ -10,8 +10,8 @@ Welcome to the PR<sup>2</sup> database wiki!
 * [The pr2database package for R](https://github.com/vaulot/pr2database/wiki/The-R-pr2database-package)
 * [Papers citing PR<sup>2</sup>](https://github.com/vaulot/pr2_database/wiki/Papers-citing-PR2)
 
-# Primers used to amplify 18S rRNA
-* [Primer table](https://github.com/pr2database/pr2database/wiki/18S-rRNA-primer-table)
+# Related information 
+* [Compilation of primers used to amplify 18S rRNA](https://github.com/pr2database/pr2database/wiki/18S-rRNA-primer-table)
 
 # Releases
 * [Latest PR<sup>2</sup> release](https://github.com/vaulot/pr2_database/releases)
