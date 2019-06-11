@@ -1,6 +1,11 @@
 A compilation of 18S rRNA primers from the literature.
 
-Please report errors or primers not listed here in the [Issues page of the PR2 database](https://github.com/vaulot/pr2_database/issues)
+Please report errors or primers not listed here in the [Issues page of the PR2 database](https://github.com/vaulot/pr2_database/issues).
+
+#### Contributors
+Stefan Geisen: S.Geisen@nioo.knaw.nl   
+Fréderic Mahé: frederic.mahe@cirad.fr   
+Daniel Vaulot: vaulot@gmail.com   
 
 
 | name                | sequence                    | direction | start\_yeast | end\_yeast | specificity     | doi                                                  |
