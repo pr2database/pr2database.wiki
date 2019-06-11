@@ -1,4 +1,6 @@
-A compilation of 18S rRNA primers.
+A compilation of 18S rRNA primers from the literature.
+
+Please report errors or primers not listed here in the [Issues page of the PR2 database](https://github.com/vaulot/pr2_database/issues)
 
 
 | name                | sequence                    | direction | start\_yeast | end\_yeast | specificity     | doi                                                  |
