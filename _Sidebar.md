@@ -12,6 +12,7 @@
 
 ### Related information
 * [Primers 18S rRNA](https://github.com/pr2database/pr2database/wiki/18S-rRNA-primer-table)
+* [Primer sets 18S rRNA](https://github.com/pr2database/pr2database/wiki/18S-rRNA-primer-sets-table)
 
 ### PR<sup>2</sup> releases
 * [Latest release](https://github.com/vaulot/pr2_database/releases)
