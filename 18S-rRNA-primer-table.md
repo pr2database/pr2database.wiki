@@ -1,12 +1,14 @@
+
 A compilation of 18S rRNA primers from the literature.
 
-Please report errors or primers not listed here in the [Issues page of the PR2 database](https://github.com/vaulot/pr2_database/issues).
+Please report errors or primers not listed here in the [Issues page of
+the PR2 database](https://github.com/vaulot/pr2_database/issues).
 
 #### Contributors
-Stefan Geisen: S.Geisen@nioo.knaw.nl   
-Fréderic Mahé: frederic.mahe@cirad.fr   
-Daniel Vaulot: vaulot@gmail.com   
 
+Stefan Geisen: <S.Geisen@nioo.knaw.nl>  
+Fréderic Mahé: <frederic.mahe@cirad.fr>  
+Daniel Vaulot: <vaulot@gmail.com>
 
 | name                | sequence                    | direction | start\_yeast | end\_yeast | specificity     | doi                                                  |
 | :------------------ | :-------------------------- | :-------- | -----------: | ---------: | :-------------- | :--------------------------------------------------- |
@@ -22,7 +24,7 @@ Daniel Vaulot: vaulot@gmail.com
 | 515f Univ           | GTGYCAGCMGCCGCGGTAA         | fwd       |          561 |        579 |                 | <https://doi.org/10.1038/nmicrobiol.2016.5>          |
 | 563f                | GCCAGCAVCYGCGGTAAY          | fwd       |          563 |        580 |                 | <https://doi.org/10.1371/journal.pone.0095567>       |
 | V4\_1f              | CCAGCASCYGCGGTAATWCC        | fwd       |          564 |        583 |                 | <https://doi.org/10.1111/1462-2920.13235>            |
-| TAReuk454FWD1       | CCAGCASCYGCGGTAATTCC        | fwd       |          564 |        583 |                 |                                                      |
+| TAReuk454FWD1Â      | CCAGCASCYGCGGTAATTCC        | fwd       |          564 |        583 |                 | <https://doi.org/10.1111/j.1365-294X.2009.04480.x>   |
 | Claudia Vannini (F) | CCAGCASCCGCGGTAATWCC        | fwd       |          564 |        583 | ciliates        | <https://doi.org/10.1007/s00248-016-0912-8>          |
 | F-566               | CAGCAGCCGCGGTAATTCC         | fwd       |          565 |        583 |                 | <https://doi.org/10.1371/journal.pone.0087624>       |
 | EUKAF               | GCCGCGGTAATTCCAGCTC         | fwd       |          570 |        588 |                 | <https://doi.org/10.1016/j.ijheh.2017.10.008>        |
@@ -78,8 +80,8 @@ Daniel Vaulot: vaulot@gmail.com
 | 1388F               | TTGTACACACCGCCCGTCGC        | fwd       |         1626 |       1645 |                 | <https://doi.org/10.1093/femsec/fiw200>              |
 | 1391F               | GTACACACCGCCCGTC            | fwd       |         1628 |       1643 |                 | <https://doi.org/>?                                  |
 | 1392-R              | ACGGGCGGTGTGTRC             | rev       |         1628 |       1642 |                 | <https://doi.org/10.1038/ncomms3457>                 |
-| U1517R              | ACGGCTACCTTGTTACGACTT       | rev       |         1754 |       1774 |                 | <https://doi.org/10.1038/ismej.2011.6>               |
 | U1492R              | GGTTACCTTGTTACGACTT         | rev       |         1754 |       1772 |                 | <https://doi.org/10.1038/ismej.2011.6>               |
+| U1517R              | ACGGCTACCTTGTTACGACTT       | rev       |         1754 |       1774 |                 | <https://doi.org/10.1038/ismej.2011.6>               |
 | 1818r               | ACGGAAACCTTGTTACGA          | rev       |         1757 |       1774 |                 | <https://doi.org/10.1111/j.1574-6941.2011.01072.x>   |
 | EukB                | TGATCCTTCTGCAGGTTCACCTAC    | rev       |         1773 |       1796 |                 | <https://doi.org/10.1016/0378-1119(88)90066-2>       |
 | 1510R               | CCTTCYGCAGGTTCACCTAC        | rev       |         1773 |       1792 |                 | <https://doi.org/10.1371/journal.pone.0006372>       |
