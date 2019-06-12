@@ -12,6 +12,7 @@ Welcome to the PR<sup>2</sup> database wiki!
 
 # Related information 
 * [Compilation of primers used to amplify 18S rRNA](https://github.com/pr2database/pr2database/wiki/18S-rRNA-primer-table)
+* [Compilation of primer used for metabarcoding of 18S rRNA](https://github.com/pr2database/pr2database/wiki/18S-rRNA-primer-sets-table)
 
 # Releases
 * [Latest PR<sup>2</sup> release](https://github.com/vaulot/pr2_database/releases)
