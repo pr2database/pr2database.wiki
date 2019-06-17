@@ -11,9 +11,8 @@
 * [Papers citing PR<sup>2</sup>](https://github.com/vaulot/pr2_database/wiki/Papers-citing-PR2)
 
 ### Related information
-* [Primers 18S rRNA](https://github.com/pr2database/pr2database/wiki/18S-rRNA-primers)
-* [Primer sets 18S rRNA](https://github.com/pr2database/pr2database/wiki/18S-rRNA-primer-sets)
-* [_In silico_ analysis of primers](https://vaulot.github.io/pr2/PR2_Primers.html)
+* [_In silico_ analysis of primers](https://github.com/pr2database/pr2-primers)
+
 
 ### PR<sup>2</sup> releases
 * [Latest release](https://github.com/vaulot/pr2_database/releases)
