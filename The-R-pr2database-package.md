@@ -230,6 +230,6 @@ Drawing a map of sequence locations
 
 ![](https://github.com/vaulot/pr2_database/blob/master/img/sequence_map-1.png)
 
-* A very good tutorial by [Margaret Mars Brisbin](https://twitter.com/MargaretBrisbin) on how to combine PR2 metadata with Python to locate sequences using all the metadata information (lat, long, country and fuzzy localization): https://maggimars.github.io/eukGeoBlast/eGB.html
+* A very good tutorial by [Margaret Mars Brisbin](https://twitter.com/MargaretBrisbin) on how to combine PR2 metadata with Python to locate sequences using all the metadata information (lat, long, country and fuzzy localization): https://maggimars.github.io/eukGeoBlast/eGB.html and https://github.com/maggimars/eukGeoBlast
 
 ![](https://github.com/vaulot/pr2_database/blob/master/img/pr2_loc_fuzzy.png)
