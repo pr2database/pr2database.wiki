@@ -32,7 +32,7 @@ Table | Fields | Comment
 pr2_main | pr2_accession, genbank_accession, species, editing hitory |  
 pr2_sequence | genbank_accession, sequence | linked to pr2_main by genbank_accession  
 pr2_metadata | metadata from GenBank and from published references |  linked to pr2_main by genbank_accession
-taxo | kingdom -> species, editing history |  linked to pr2_main by species
+pr2_taxonomy | kingdom -> species, editing history |  linked to pr2_main by species
 
 ![pr2 database structure](https://github.com/vaulot/pr2_database/blob/master/img/pr2_database_structure_4.9.0.png)
 
@@ -40,8 +40,17 @@ taxo | kingdom -> species, editing history |  linked to pr2_main by species
 
 PR2 version | Table | Field | Action | Comment  
 --- | --- | --- | ---  | ---
+4.12.0 | pr2_main | gene  | A | 18S_RNA, 16S_RNA
+| | | organelle | A |  nucleus, plastid, mitochondria, nucleomorph, apicoplast (left empty for cyanobacteria)
+| | pr2_metadata | gb_organelle | A |  import the corresponding gb field
+| | | pr2_sequence_origin | M |  add other possibilities such as genome and metagenome
+| | | pr2_continent, pr2_country, pr2_country_lat, pr2_country_lon | A |  geographical origin extracted from gb_country field, gb_isolation_source, eukref_geo_loc_name
+| | | pr2_location, pr2_location_lat, pr2_location_lon | A |  geographical origin extracted from gb_country field, gb_isolation_source, eukref_geo_loc_name
+| | | pr2_sea, pr2_sea_lat, pr2_sea_lon | A |  geographical origin extracted from gb_country field, gb_isolation_source, eukref_geo_loc_name
+| |pr2_sequence | sequence_hash | A |  hash value of the sequence (using R function [digest::sha1](https://cran.r-project.org/web/packages/openssl/vignettes/crypto_hashing.html)
+| |pr2_taxonomy | taxon_trophic_mode | A |  detailed trophic mode (e.g. "C-fixation constitutive; Mixotroph") - for future use
 4.11.1 | pr2_metadata | gb_reference | A |  Contains the whole REFERENCE field from GenBank
-4.11.1 | pr2_metadata | eukref_publication eukref_authors eukref_journal | M |  Merged into gb_publication, gb_authors, gb_journal
+ |  | eukref_publication eukref_authors eukref_journal | M |  Merged into gb_publication, gb_authors, gb_journal
 4.11.0 | pr2_metadata | eukref_publication eukref_authors eukref_journal eukref_notes | A | Added
 4.11.0 | pr2_metadata | pr2_xxx | M | fields annotated by Eukref renamed back to eukref_xxx
 4.11.0  | pr2_main | taxo_id | R | not used anymore since linked is done by species (this will be probably reinstated later on a different form using a different format for the taxonomy table).
