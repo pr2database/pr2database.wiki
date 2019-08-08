@@ -1,6 +1,7 @@
 ## Version 4.12.0
    
 **Date** : 8 August 2019
+
 https://github.com/pr2database/pr2database/releases/tag/v4.12.0
 
 ### Major changes
@@ -11,6 +12,7 @@ https://github.com/pr2database/pr2database/releases/tag/v4.12.0
 
 ## Version 4.11.1 
 **Date** : 13 December 2018
+
 https://github.com/pr2database/pr2database/releases/tag/4.11.1
 
 **Mostly small changes and bug fixes**    
@@ -18,6 +20,7 @@ https://github.com/pr2database/pr2database/releases/tag/4.11.1
 ## Version 4.11.0 
    
 **Date** : 30 October 2018  
+
 https://github.com/pr2database/pr2database/releases/tag/4.11.0
 
 ### Major changes
