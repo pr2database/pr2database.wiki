@@ -3,10 +3,10 @@
 **Date** : 8 August 2019
 
 ### Major changes
-* Apicomplexa taxonomy completely updated with more than 2600 new sequences
-* Inclusion of more than 6,000 16S plastid and cyanobacteria sequences from the PhytoRef database
-* Stramenopiles taxonomy updated
-* Geolocalisation of sequences more than 90,000 sequences with at least country or ocean coordinates
+* **Apicomplexa** taxonomy completely updated with more than 2600 new sequences
+* Inclusion of more than 6,000 **16S plastid and cyanobacteria sequences** from the PhytoRef database
+* **Stramenopiles** taxonomy updated
+* **Geolocalisation** of sequences more than 90,000 sequences with at least country or ocean coordinates
 
 https://github.com/pr2database/pr2database/releases/tag/v4.12.0
 
