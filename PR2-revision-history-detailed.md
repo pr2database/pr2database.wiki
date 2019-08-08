@@ -1,62 +1,32 @@
-## Version 4.12.0 (not yet released)
-**Annotators** : Daniel Vaulot    
-**Date planned** : May 2019  
+## Version 4.12.0
+   
+**Date** : 8 August 2019
 
-### Database changes
+### Major changes
+* Apicomplexa taxonomy completely updated with more than 2600 new sequences
+* Inclusion of more than 6,000 16S plastid and cyanobacteria sequences from the PhytoRef database
+* Stramenopiles taxonomy updated
+* Geolocalisation of sequences more than 90,000 sequences with at least country or ocean coordinates
 
-### Bug fixes
-
-### Chlorophyta
-* Mamiellophyceae (_Micromonas_) - Clades changed according to [Tragin and Vaulot 2019](https://www.nature.com/articles/s41598-019-41680-6)
-
+https://github.com/pr2database/pr2database/releases/tag/v4.12.0
 
 ## Version 4.11.1 
-**Mostly small changes and bug fixes**    
 **Date** : 13 December 2018
+**Mostly small changes and bug fixes**    
 
-### Database changes
-* Fields eukref_publication, eukref_authors, eukref_journal merged into  gb_publication, gb_authors, gb_journal
-* Field gb_reference added
-
-### Bug fixes
-* 1 sequence duplicated removed GU824068.1.1173_U
-* Sequence KT860933 shortened because end bad
+https://github.com/pr2database/pr2database/releases/tag/4.11.1
 
 
 ## Version 4.11.0 
-**Annotators** : Daniel Vaulot, Adriana Lopes dos Santos, Vittorio Boscaro (Eukref)     
+   
 **Date** : 30 October 2018  
 
-### Database changes
-* Database is now available as a R datafile and 
-* Remove sequences shorter than 500 bp - 173 sequences affected
+### Major changes
+* Chlorophyta
+* Ciliates (from EukRef workshop)
+* Database provided as R datafile
 
-### Bug fixes
-* Correct some Genbank clone information (`gb-clone`) that were wrongly formatted as dates (e.g. `07-02` was mis-labelled as `jul.-02`).
-* Correct PR2 accession numbers, start, end and label - 1170 sequences affected
-* GenBank entries with 2 PR2 sequences and different taxonomy: 4 sequences corrected and 2 removed (AF245249, AY706334, FJ848510, JF276416, KM020045, KM020071)
-* [R Script - PR2 update 4.11 - Management](https://vaulot.github.io/pr2/PR2_update_4.11.0_Misc.html)
-
-
-### Chlorophyta
-* Orders Prasinococcales and Palmophyllales incorporated into class [Palmophyllophyceae](http://www.algaebase.org/browse/taxonomy/detail/?taxonid=p46841dcb7a325b00).
-* Prasinophytes clade VII moved to the two newly created classes: Chloropicophyceae and Picocystophycaeae - 198 sequences updated and 104 sequences added ([Lopes dos Santos et al. 2018](http://www.nature.com/articles/s41598-017-12412-5)).
-* Mamiellophyceae (_Micromonas_, _Ostreococcus_, _Mantoniella_) - 872 sequences updated and 8 sequences added ([Tragin and Vaulot 2018](https://www.biorxiv.org/content/early/2018/10/22/449298))
-* [R Script - PR2 update 4.11 - Chloropicophyceae](https://vaulot.github.io/pr2/PR2_update_4.11.0_Chloropicophyceae.html)
-* [R Script - PR2 update 4.11 - Mamiellophyceae](https://vaulot.github.io/pr2/PR2_update_4.11.0_Mamiellophyceae.html)
-
-### Ciliates (from [Eukref](http://eukref.org/)) 
-* Follows the publication of [Boscaro et al.](http://doi.wiley.com/10.1111/1462-2920.14264)
-* Sequences annotated by Eukref as either "low quality" (125) or "chimeras" (283) have been annotated and removed from PR2.
-* Sequences with taxonomy updated: 4550
-* New sequences added: 2478 sequences
-* Sequences removed (will need to be re-examined later) : 652
-* [R Script - PR2 update 4.11 - Ciliophora](https://vaulot.github.io/pr2/PR2_update_4.11.0_EukRef_Ciliates.html)
-
-### References
-* [Lopes dos Santos, A., Pollina, T., Gourvil, P., Corre, E., Marie, D., Garrido, J.L., Rodríguez, F. et al. 2017. Chloropicophyceae, a new class of picophytoplanktonic prasinophytes. Sci. Rep. 7:14019.](http://www.nature.com/articles/s41598-017-12412-5)
-* [Tragin, M. & Vaulot, D. 2018. Novel diversity within marine Mamiellophyceae (Chlorophyta) unveiled by metabarcoding. bioRxiv.](https://www.biorxiv.org/content/early/2018/10/22/449298)
-* [Boscaro, V., Santoferrara, L.F., Zhang, Q., Gentekaki, E., Syberg-Olsen, M.J., del Campo, J. & Keeling, P.J. 2018. EukRef-Ciliophora: A manually curated, phylogeny-based database of small subunit rRNA gene sequences of ciliates. Environ. Microbiol.](http://doi.wiley.com/10.1111/1462-2920.14264)
+https://github.com/pr2database/pr2database/releases/tag/4.11.0
 
 ## Version 4.10.0
 * [R script used to update to 4.10.0](https://vaulot.github.io/pr2/PR2_update_4.10.0_pr2_original.html)
