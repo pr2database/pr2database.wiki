@@ -2,6 +2,11 @@
 
 PR2 version | Date | Who | Major group updated  
 --- | --- | --- | ---  
+4.12 | 08/08/2019 | D. Vaulot | Geolocalisation of sequences
+|   | | J. del Campo | Apicomplexa - Taxonomy updated - 2619 new sequences, 5889+239 sequences updated, 89 sequences removed
+|   | | C. Gaonkar | Chaetoceros -  196 new sequences added and taxonomy updated
+|   | | R. Massana | Stramenopiles - Taxonomy updated
+|   | | J. Decelle/ D. Vaulot | 16S plastid and cyanobacteria sequences
 4.11 | 30/10/2018 | D. Vaulot | Various bug fixes. Remove sequences shorter than 500 bp
 |   | | A. Lopes dos Santos | Chlorophyta - Three new classes introducted (Chloropicophyceae, Picocystophyceae,  Palmophyllophyceae) - 198 sequences updated and 104 sequences added
 |   | | D. Vaulot | Chlorophyta - Mamiellophyceae (_Micromonas_, _Ostreococcus_, _Mantoniella_) - 872 sequences updated and 8 sequences added
