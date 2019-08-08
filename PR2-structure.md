@@ -12,7 +12,8 @@
 
 ## Rules for sequences
 * Minimum length = 500 bp
-* Maximum number of ambuiguities (N) = 20
+* Maximum number of ambiguities (N) = 20
+* No more than 2 consecutives N (so sequences such as ..ATGNNNAT.. are removed)
 
 ## Construction of PR2 id (pr2_accession)
 Accession.Start.End_X  
