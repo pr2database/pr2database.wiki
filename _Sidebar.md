@@ -7,7 +7,7 @@
 * [Database structure](https://github.com/vaulot/pr2_database/wiki/PR2-structure)
 * [Statistics](https://vaulot.github.io/pr2/PR2_analysis.html)
 * [Files provided](https://github.com/vaulot/pr2_database/wiki/PR2-files)
-* [The R pr2database package](https://github.com/vaulot/pr2_database/wiki/PR2_R_database)
+* [The R pr2database package](https://github.com/vaulot/pr2_database/wiki/PR2-R-database-package)
 * [Papers citing PR<sup>2</sup>](https://github.com/vaulot/pr2_database/wiki/Papers-citing-PR2)
 
 ### Related information
