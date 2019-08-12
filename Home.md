@@ -7,7 +7,7 @@ Welcome to the PR<sup>2</sup> database wiki!
 * [PR<sup>2</sup> database structure](https://github.com/vaulot/pr2_database/wiki/PR2-structure)
 * [PR2 statistics](https://vaulot.github.io/pr2/PR2_analysis.html)
 * [PR<sup>2</sup> files provided](https://github.com/vaulot/pr2_database/wiki/PR2-files)
-* [The pr2database package for R](https://github.com/pr2database/pr2database/blob/master/PR2_R_database.md)
+* [The pr2database package for R](https://github.com/vaulot/pr2_database/wiki/PR2_R_database)
 * [Papers citing PR<sup>2</sup>](https://github.com/vaulot/pr2_database/wiki/Papers-citing-PR2)
 
 # Related information 
