@@ -90,7 +90,7 @@ A set of 1657 sequences have been labelled as **references** for dinoflagellates
 
 ## Version 4.7.2
 **Annotators** : Wei-Ting Chen  
-**Date** : 27-09-2017
+**Date** : 22-11-2017
 
 ### Ciliates
 * Taxonomy updated for 31 sequences
