@@ -2,8 +2,6 @@
 
 All information about  PR<sup>2</sup> has been now moved to the [PR<sup>2</sup> web site](https://pr2-database.org/team/)
 
-Welcome to the PR<sup>2</sup> database wiki!
-
 # Basic information about PR<sup>2</sup>
 * [About PR<sup>2</sup> introduction](https://pr2-database.org/#about)
 * [PR<sup>2</sup> database structure](https://pr2-database.org/documentation/pr2-structure/)
